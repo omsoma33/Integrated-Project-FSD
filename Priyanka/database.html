@@ -1,0 +1,1002 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Database | Lost &amp; Found Matcher</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <a class="brand" href="index.html">
+            Lost &amp; Found Matcher
+        </a>
+
+        <button id="menuBtn" class="icon-btn"
+            aria-label="Toggle menu" aria-expanded="false">
+            &#9776;
+        </button>
+
+        <nav id="nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="database.html" aria-current="page">Database</a></li>
+                <li><a href="analysis.html">Analysis</a></li>
+                <li><a href="team.html">Team</a></li>
+            </ul>
+        </nav>
+
+        <button id="themeBtn" class="icon-btn"
+            aria-label="Toggle dark mode">
+            &#9790;
+        </button>
+
+    </header>
+
+    <main>
+
+        <h1>Database</h1>
+
+        <p>
+            The data lives in four MySQL tables.
+            Files:
+            <a href="sql/schema.sql">schema.sql</a>,
+            <a href="sql/data.sql">data.sql</a>,
+            <a href="sql/queries.sql">queries.sql</a>.
+        </p>
+
+        <!-- ER Diagram -->
+
+        <section id="er">
+
+            <h2>ER diagram</h2>
+
+            <figure>
+
+                <img class="er"
+                    src="assets/er_diagram.svg"
+                    alt="ER diagram: CATEGORY 1 to N ITEM, ITEM 1 to N REPORT, LOCATION 1 to N REPORT, with attributes and primary keys">
+
+                <figcaption>
+                    Chen notation. A category classifies many items
+                    (every item has a category). An item appears in
+                    many reports, and a location is the place of
+                    many reports. A report may lack an item or a
+                    location, so participation there is partial.
+                </figcaption>
+
+            </figure>
+
+        </section>
+
+        <!-- Relational Schema -->
+
+        <section id="schema">
+
+            <h2>Relational schema</h2>
+
+            <p class="mono-block">
+                CATEGORY(<u>category_id</u>, category_name)<br>
+                ITEM(<u>item_id</u>, item_name, <em>category_id</em>, is_specified)<br>
+                LOCATION(<u>location_id</u>, location_name)<br>
+                REPORT(<u>record_id</u>, report_type, <em>item_id</em>,
+                <em>location_id</em>, date_reported, status)
+            </p>
+
+            <p>
+                Underlined = primary key, italic = foreign key.
+            </p>
+
+            <h3><code>category</code></h3>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Column</th>
+                            <th>Type</th>
+                            <th>Constraints</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>category_id</td>
+                            <td>INT</td>
+                            <td>PK, AUTO_INCREMENT</td>
+                        </tr>
+
+                        <tr>
+                            <td>category_name</td>
+                            <td>VARCHAR(30)</td>
+                            <td>NOT NULL, UNIQUE</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3><code>item</code></h3>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Column</th>
+                            <th>Type</th>
+                            <th>Constraints</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>item_id</td>
+                            <td>INT</td>
+                            <td>PK, AUTO_INCREMENT</td>
+                        </tr>
+
+                        <tr>
+                            <td>item_name</td>
+                            <td>VARCHAR(40)</td>
+                            <td>NOT NULL, UNIQUE</td>
+                        </tr>
+
+                        <tr>
+                            <td>category_id</td>
+                            <td>INT</td>
+                            <td>FK → category, NOT NULL</td>
+                        </tr>
+
+                        <tr>
+                            <td>is_specified</td>
+                            <td>TINYINT(1)</td>
+                            <td>NOT NULL, DEFAULT 1, CHECK IN (0,1)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3><code>location</code></h3>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Column</th>
+                            <th>Type</th>
+                            <th>Constraints</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>location_id</td>
+                            <td>INT</td>
+                            <td>PK, AUTO_INCREMENT</td>
+                        </tr>
+
+                        <tr>
+                            <td>location_name</td>
+                            <td>VARCHAR(40)</td>
+                            <td>NOT NULL, UNIQUE</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3><code>report</code></h3>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Column</th>
+                            <th>Type</th>
+                            <th>Constraints</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>record_id</td>
+                            <td>CHAR(5)</td>
+                            <td>PK, CHECK LIKE 'R____'</td>
+                        </tr>
+
+                        <tr>
+                            <td>report_type</td>
+                            <td>VARCHAR(5)</td>
+                            <td>NULL allowed, CHECK IN ('Lost','Found')</td>
+                        </tr>
+
+                        <tr>
+                            <td>item_id</td>
+                            <td>INT</td>
+                            <td>FK → item, NULL allowed</td>
+                        </tr>
+
+                        <tr>
+                            <td>location_id</td>
+                            <td>INT</td>
+                            <td>FK → location, NULL allowed</td>
+                        </tr>
+
+                        <tr>
+                            <td>date_reported</td>
+                            <td>DATE</td>
+                            <td>NULL allowed, CHECK within 2026</td>
+                        </tr>
+
+                        <tr>
+                            <td>status</td>
+                            <td>VARCHAR(10)</td>
+                            <td>NOT NULL, DEFAULT 'Open', CHECK IN ('Open','Matched','Closed')</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <!-- Normalisation -->
+
+        <section id="norm">
+
+            <h2>Normalisation</h2>
+
+            <div class="tabs" role="tablist">
+
+                <button class="tab-btn active" role="tab"
+                    data-tab="t0" aria-selected="true">
+                    Starting point
+                </button>
+
+                <button class="tab-btn" role="tab"
+                    data-tab="t1" aria-selected="false">
+                    1NF
+                </button>
+
+                <button class="tab-btn" role="tab"
+                    data-tab="t2" aria-selected="false">
+                    2NF
+                </button>
+
+                <button class="tab-btn" role="tab"
+                    data-tab="t3" aria-selected="false">
+                    3NF
+                </button>
+
+                <button class="tab-btn" role="tab"
+                    data-tab="t4" aria-selected="false">
+                    BCNF
+                </button>
+
+                <button class="tab-btn" role="tab"
+                    data-tab="t5" aria-selected="false">
+                    Handling missing data
+                </button>
+
+            </div>
+
+            <div class="tab-panel active" id="t0" role="tabpanel">
+
+                <p>
+                    Universal relation R(record_id, report_type,
+                    item_name, category, location, date_reported)
+                    — 1000 rows.
+                </p>
+
+                <ul>
+                    <li>
+                        Functional dependency 1:
+                        record_id → report_type, item_name, category,
+                        location, date_reported (record_id is unique
+                        in all 1000 rows).
+                    </li>
+
+                    <li>
+                        Functional dependency 2:
+                        item_name → category (checked on the data:
+                        each of the 29 distinct item names maps to
+                        exactly one category, 0 violations).
+                    </li>
+
+                    <li>
+                        Candidate key: {record_id} only.
+                        No other attribute set determines every column.
+                    </li>
+
+                    <li>
+                        Before normalising, item names were cleaned
+                        (e.g. 'backpack' and 'Backpack' were the same
+                        item written two ways; 50 spellings collapse
+                        to 29 items). Missing values are kept as NULL,
+                        not guessed.
+                    </li>
+                </ul>
+
+            </div>
+
+            <div class="tab-panel" id="t1" role="tabpanel">
+
+                <p>
+                    Rule: every attribute is atomic, there are no
+                    repeating groups, and a primary key exists.
+                </p>
+
+                <ul>
+                    <li>
+                        All six columns hold a single value per cell
+                        (no lists, no multi-valued fields), so R is
+                        already in 1NF.
+                    </li>
+
+                    <li>Primary key chosen: record_id.</li>
+                </ul>
+
+            </div>
+
+            <div class="tab-panel" id="t2" role="tabpanel">
+
+                <p>
+                    Rule: 1NF and no partial dependency of a
+                    non-key attribute on part of the key.
+                </p>
+
+                <ul>
+                    <li>
+                        The only candidate key, record_id, is a
+                        single attribute, so a partial dependency
+                        is impossible. R is already in 2NF.
+                    </li>
+                </ul>
+
+            </div>
+
+            <div class="tab-panel" id="t3" role="tabpanel">
+
+                <p>
+                    Rule: 2NF and no transitive dependency of a
+                    non-key attribute on the key.
+                </p>
+
+                <ul>
+                    <li>
+                        Transitive dependency found:
+                        record_id → item_name → category.
+                        Category depends on the item, not directly
+                        on the report.
+                    </li>
+
+                    <li>
+                        Fix: split into
+                        REPORT(record_id, report_type, item_name,
+                        location, date_reported) and
+                        ITEM(item_name, category). Now every non-key
+                        attribute in each table depends on that
+                        table's key only.
+                    </li>
+
+                    <li>
+                        Design step beyond the strict 3NF rule:
+                        category and location are moved to their own
+                        lookup tables with integer keys (CATEGORY,
+                        LOCATION). Each value is repeated dozens of
+                        times in the data (e.g. 21 location names
+                        across 897 reports), so one table per value
+                        stops spelling variants and makes it easy
+                        to add details later.
+                    </li>
+
+                    <li>
+                        Final schema:
+                        CATEGORY(category_id, category_name),
+                        ITEM(item_id, item_name, category_id),
+                        LOCATION(location_id, location_name),
+                        REPORT(record_id, report_type, item_id,
+                        location_id, date_reported, status).
+                    </li>
+                </ul>
+
+            </div>
+
+            <div class="tab-panel" id="t4" role="tabpanel">
+
+                <p>
+                    Rule: for every functional dependency X → Y,
+                    X must be a superkey.
+                </p>
+
+                <ul>
+                    <li>
+                        REPORT: only determinant is record_id (the key).
+                        ITEM: item_id and item_name are both candidate
+                        keys, and item_name → category_id has a key
+                        on the left. CATEGORY and LOCATION: each has
+                        two candidate keys (id and name). Every
+                        determinant is a superkey, so the schema
+                        is in BCNF.
+                    </li>
+                </ul>
+
+            </div>
+
+            <div class="tab-panel" id="t5" role="tabpanel">
+
+                <p>
+                    The 77 reports with a missing item name but a
+                    known category cannot point to a real item.
+                </p>
+
+                <ul>
+                    <li>
+                        Rather than throw the category away, each
+                        category has one placeholder item
+                        'Unspecified &lt;category&gt;' (is_specified = 0).
+                        9 reports with both item and category missing
+                        keep item_id = NULL.
+                    </li>
+
+                    <li>
+                        This is why report_type, item_id, location_id
+                        and date_reported allow NULL: the source data
+                        genuinely lacks them.
+                    </li>
+                </ul>
+
+            </div>
+
+        </section>
+
+        <!-- Sample Data -->
+
+        <section id="sample">
+
+            <h2>Sample data</h2>
+
+            <h3><code>category</code> (first 5 of 11 rows)</h3>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>category_id</th>
+                            <th>category_name</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr><td>1</td><td>Accessories</td></tr>
+                        <tr><td>2</td><td>Bags</td></tr>
+                        <tr><td>3</td><td>Books</td></tr>
+                        <tr><td>4</td><td>Bottle</td></tr>
+                        <tr><td>5</td><td>Clothing</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3><code>item</code> (first 5 of 39 rows)</h3>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>item_id</th>
+                            <th>item_name</th>
+                            <th>category_id</th>
+                            <th>is_specified</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr><td>1</td><td>Backpack</td><td>2</td><td>1</td></tr>
+                        <tr><td>2</td><td>Bluetooth Speaker</td><td>8</td><td>1</td></tr>
+                        <tr><td>3</td><td>Calculator</td><td>8</td><td>1</td></tr>
+                        <tr><td>4</td><td>Diary</td><td>10</td><td>1</td></tr>
+                        <tr><td>5</td><td>Drawing Book</td><td>10</td><td>1</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3><code>location</code> (first 5 of 21 rows)</h3>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>location_id</th>
+                            <th>location_name</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr><td>1</td><td>Auditorium</td></tr>
+                        <tr><td>2</td><td>Basketball Court</td></tr>
+                        <tr><td>3</td><td>Block A</td></tr>
+                        <tr><td>4</td><td>Cafeteria</td></tr>
+                        <tr><td>5</td><td>Canteen</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3><code>report</code> (first 5 of 1000 rows)</h3>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>record_id</th>
+                            <th>report_type</th>
+                            <th>item_id</th>
+                            <th>location_id</th>
+                            <th>date_reported</th>
+                            <th>status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr><td>R0001</td><td>Found</td><td>14</td><td>9</td><td>2026-10-21</td><td>Open</td></tr>
+                        <tr><td>R0002</td><td>Lost</td><td>22</td><td>15</td><td>2026-08-15</td><td>Open</td></tr>
+                        <tr><td>R0003</td><td>Lost</td><td>2</td><td>17</td><td>2026-08-04</td><td>Open</td></tr>
+                        <tr><td>R0004</td><td>Found</td><td>3</td><td>8</td><td>2026-11-03</td><td>Open</td></tr>
+                        <tr><td>R0005</td><td>Found</td><td>16</td><td>14</td><td>2026-09-05</td><td>Open</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <!-- Explore Reports -->
+
+        <section id="explorer">
+
+            <h2>Explore all 1000 reports</h2>
+
+            <div class="filters">
+
+                <label>
+                    Search
+                    <input id="q" type="search"
+                        placeholder="item, location, id...">
+                </label>
+
+                <label>
+                    Type
+                    <select id="typeSel">
+                        <option value="">All</option>
+                        <option>Lost</option>
+                        <option>Found</option>
+                    </select>
+                </label>
+
+                <label>
+                    Category
+                    <select id="catSel">
+                        <option value="">All</option>
+                        <option>Accessories</option>
+                        <option>Bags</option>
+                        <option>Books</option>
+                        <option>Bottle</option>
+                        <option>Clothing</option>
+                        <option>Container</option>
+                        <option>Documents</option>
+                        <option>Electronics</option>
+                        <option>Keys</option>
+                        <option>Stationery</option>
+                        <option>Wallet</option>
+                    </select>
+                </label>
+
+            </div>
+
+            <p id="count" class="note" aria-live="polite"></p>
+
+            <div class="table-wrap">
+
+                <table id="dataTable">
+
+                    <thead>
+                        <tr>
+                            <th>Record</th>
+                            <th>Type</th>
+                            <th>Item</th>
+                            <th>Category</th>
+                            <th>Location</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- SQL Queries and Output -->
+
+        <section id="queries">
+
+            <h2>SQL queries and output</h2>
+
+            <!-- Q1 -->
+
+            <article class="query">
+
+                <h3>Q1. Lost vs Found reports</h3>
+
+                <p>
+                    How many reports of each type exist
+                    (including reports whose type is missing)?
+                </p>
+
+                <pre><code>SELECT COALESCE(report_type, 'Unknown') AS report_type,
+       COUNT(*) AS total_reports
+FROM report
+GROUP BY COALESCE(report_type, 'Unknown')
+ORDER BY total_reports DESC;</code></pre>
+
+                <button class="btn small toggle-output"
+                    aria-expanded="false" data-target="out0">
+                    Show output
+                </button>
+
+                <div id="out0" class="query-output" hidden>
+
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>report_type</th>
+                                    <th>total_reports</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr><td>Found</td><td>488</td></tr>
+                                <tr><td>Lost</td><td>480</td></tr>
+                                <tr><td>Unknown</td><td>32</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- Q2 -->
+
+            <article class="query">
+
+                <h3>Q2. Top 5 most reported items</h3>
+
+                <p>Which named items are reported most often?</p>
+
+                <pre><code>SELECT i.item_name, c.category_name,
+       COUNT(*) AS total_reports
+FROM report r
+JOIN item i ON r.item_id = i.item_id
+JOIN category c ON i.category_id = c.category_id
+WHERE i.is_specified = 1
+GROUP BY i.item_id, i.item_name, c.category_name
+ORDER BY total_reports DESC, i.item_name
+LIMIT 5;</code></pre>
+
+                <button class="btn small toggle-output"
+                    aria-expanded="false" data-target="out1">
+                    Show output
+                </button>
+
+                <div id="out1" class="query-output" hidden>
+
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>item_name</th>
+                                    <th>category_name</th>
+                                    <th>total_reports</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr><td>Tiffin Box</td><td>Container</td><td>42</td></tr>
+                                <tr><td>Glasses</td><td>Accessories</td><td>40</td></tr>
+                                <tr><td>Handbag</td><td>Bags</td><td>40</td></tr>
+                                <tr><td>Power Bank</td><td>Electronics</td><td>38</td></tr>
+                                <tr><td>Sports Shoes</td><td>Clothing</td><td>38</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- Q3 -->
+
+            <article class="query">
+
+                <h3>Q3. Lost and found counts per category</h3>
+
+                <p>
+                    For every category, how many lost and how many
+                    found reports are there?
+                </p>
+
+                <pre><code>SELECT c.category_name,
+       SUM(CASE WHEN r.report_type = 'Lost' THEN 1 ELSE 0 END) AS lost,
+       SUM(CASE WHEN r.report_type = 'Found' THEN 1 ELSE 0 END) AS found,
+       COUNT(*) AS total
+FROM report r
+JOIN item i ON r.item_id = i.item_id
+JOIN category c ON i.category_id = c.category_id
+GROUP BY c.category_id, c.category_name
+ORDER BY total DESC;</code></pre>
+
+                <button class="btn small toggle-output"
+                    aria-expanded="false" data-target="out2">
+                    Show output
+                </button>
+
+                <div id="out2" class="query-output" hidden>
+
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>category_name</th>
+                                    <th>lost</th>
+                                    <th>found</th>
+                                    <th>total</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr><td>Electronics</td><td>123</td><td>123</td><td>249</td></tr>
+                                <tr><td>Stationery</td><td>87</td><td>85</td><td>176</td></tr>
+                                <tr><td>Accessories</td><td>57</td><td>76</td><td>139</td></tr>
+                                <tr><td>Clothing</td><td>57</td><td>48</td><td>108</td></tr>
+                                <tr><td>Container</td><td>37</td><td>41</td><td>83</td></tr>
+                                <tr><td>Bags</td><td>37</td><td>39</td><td>77</td></tr>
+                                <tr><td>Books</td><td>21</td><td>22</td><td>44</td></tr>
+                                <tr><td>Keys</td><td>16</td><td>17</td><td>34</td></tr>
+                                <tr><td>Bottle</td><td>15</td><td>9</td><td>28</td></tr>
+                                <tr><td>Documents</td><td>10</td><td>14</td><td>27</td></tr>
+                                <tr><td>Wallet</td><td>16</td><td>9</td><td>26</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- Q4 -->
+
+            <article class="query">
+
+                <h3>Q4. Top 5 hot-spot locations</h3>
+
+                <p>Where are items reported most often?</p>
+
+                <pre><code>SELECT l.location_name, COUNT(*) AS total_reports
+FROM report r
+JOIN location l ON r.location_id = l.location_id
+GROUP BY l.location_id, l.location_name
+ORDER BY total_reports DESC, l.location_name
+LIMIT 5;</code></pre>
+
+                <button class="btn small toggle-output"
+                    aria-expanded="false" data-target="out3">
+                    Show output
+                </button>
+
+                <div id="out3" class="query-output" hidden>
+
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>location_name</th>
+                                    <th>total_reports</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr><td>Cafeteria</td><td>58</td></tr>
+                                <tr><td>Basketball Court</td><td>52</td></tr>
+                                <tr><td>Computer Lab</td><td>50</td></tr>
+                                <tr><td>Computer Lab 2</td><td>49</td></tr>
+                                <tr><td>Block A</td><td>48</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- Q5 -->
+
+            <article class="query">
+
+                <h3>Q5. Monthly report trend</h3>
+
+                <p>How many reports were filed in each month?</p>
+
+                <pre><code>SELECT DATE_FORMAT(date_reported, '%Y-%m') AS report_month,
+       COUNT(*) AS total_reports
+FROM report
+WHERE date_reported IS NOT NULL
+GROUP BY DATE_FORMAT(date_reported, '%Y-%m')
+ORDER BY report_month;</code></pre>
+
+                <button class="btn small toggle-output"
+                    aria-expanded="false" data-target="out4">
+                    Show output
+                </button>
+
+                <div id="out4" class="query-output" hidden>
+
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>report_month</th>
+                                    <th>total_reports</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr><td>2026-08</td><td>274</td></tr>
+                                <tr><td>2026-09</td><td>275</td></tr>
+                                <tr><td>2026-10</td><td>269</td></tr>
+                                <tr><td>2026-11</td><td>150</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- Q6 -->
+
+            <article class="query">
+
+                <h3>Q6. Possible matches (the 'matcher')</h3>
+
+                <p>
+                    Pair each Lost report with a Found report of the
+                    same item at the same location, found on or after
+                    the lost date. Show the first 10 pairs and the total.
+                </p>
+
+                <pre><code>SELECT l.record_id AS lost_id,
+       f.record_id AS found_id,
+       i.item_name,
+       loc.location_name,
+       l.date_reported AS lost_on,
+       f.date_reported AS found_on
+FROM report l
+JOIN report f ON f.item_id = l.item_id
+             AND f.location_id = l.location_id
+             AND f.report_type = 'Found'
+             AND f.date_reported >= l.date_reported
+JOIN item i ON i.item_id = l.item_id
+JOIN location loc ON loc.location_id = l.location_id
+WHERE l.report_type = 'Lost'
+  AND i.is_specified = 1
+ORDER BY l.record_id, f.record_id
+LIMIT 10;</code></pre>
+
+                <button class="btn small toggle-output"
+                    aria-expanded="false" data-target="out5">
+                    Show output
+                </button>
+
+                <div id="out5" class="query-output" hidden>
+
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>lost_id</th>
+                                    <th>found_id</th>
+                                    <th>item_name</th>
+                                    <th>location_name</th>
+                                    <th>lost_on</th>
+                                    <th>found_on</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr><td>R0018</td><td>R0594</td><td>Tiffin Box</td><td>Block A</td><td>2026-08-04</td><td>2026-08-14</td></tr>
+                                <tr><td>R0021</td><td>R0369</td><td>Calculator</td><td>Classroom C1</td><td>2026-08-30</td><td>2026-10-02</td></tr>
+                                <tr><td>R0030</td><td>R0500</td><td>Handbag</td><td>Room 204</td><td>2026-10-09</td><td>2026-10-30</td></tr>
+                                <tr><td>R0037</td><td>R0024</td><td>Geometry Box</td><td>Basketball Court</td><td>2026-08-01</td><td>2026-08-04</td></tr>
+                                <tr><td>R0051</td><td>R0821</td><td>Raincoat</td><td>Design Lab</td><td>2026-09-18</td><td>2026-10-17</td></tr>
+                                <tr><td>R0063</td><td>R0797</td><td>Tiffin Box</td><td>Design Lab</td><td>2026-08-16</td><td>2026-08-27</td></tr>
+                                <tr><td>R0080</td><td>R0013</td><td>Sunglasses</td><td>Cafeteria</td><td>2026-09-07</td><td>2026-10-09</td></tr>
+                                <tr><td>R0084</td><td>R0096</td><td>Sunglasses</td><td>Computer Lab</td><td>2026-09-18</td><td>2026-10-29</td></tr>
+                                <tr><td>R0086</td><td>R0212</td><td>Pencil Pouch</td><td>Computer Lab 2</td><td>2026-09-28</td><td>2026-11-08</td></tr>
+                                <tr><td>R0091</td><td>R0972</td><td>Calculator</td><td>Room 204</td><td>2026-09-17</td><td>2026-10-08</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p class="note">
+                        Total candidate pairs in the full result: 119
+                    </p>
+
+                </div>
+
+            </article>
+
+            <!-- Q7 -->
+
+            <article class="query">
+
+                <h3>Q7. Data-quality check: missing values</h3>
+
+                <p>
+                    How many reports have a missing type, item,
+                    location or date?
+                </p>
+
+                <pre><code>SELECT SUM(report_type IS NULL) AS missing_type,
+       SUM(item_id IS NULL) AS missing_item_and_category,
+       SUM(location_id IS NULL) AS missing_location,
+       SUM(date_reported IS NULL) AS missing_date
+FROM report;</code></pre>
+
+                <button class="btn small toggle-output"
+                    aria-expanded="false" data-target="out6">
+                    Show output
+                </button>
+
+                <div id="out6" class="query-output" hidden>
+
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>missing_type</th>
+                                    <th>missing_item_and_category</th>
+                                    <th>missing_location</th>
+                                    <th>missing_date</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td>32</td>
+                                    <td>9</td>
+                                    <td>103</td>
+                                    <td>32</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
