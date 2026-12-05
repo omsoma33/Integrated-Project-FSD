@@ -1,0 +1,324 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Analysis | Lost &amp; Found Matcher</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <a class="brand" href="index.html">
+            Lost &amp; Found Matcher
+        </a>
+
+        <button id="menuBtn" class="icon-btn"
+            aria-label="Toggle menu" aria-expanded="false">
+            &#9776;
+        </button>
+
+        <nav id="nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="database.html">Database</a></li>
+                <li><a href="analysis.html" aria-current="page">Analysis</a></li>
+                <li><a href="team.html">Team</a></li>
+            </ul>
+        </nav>
+
+        <button id="themeBtn" class="icon-btn"
+            aria-label="Toggle dark mode">
+            &#9790;
+        </button>
+
+    </header>
+
+    <main>
+
+        <h1>Analysis</h1>
+
+        <!-- Dataset Description -->
+
+        <section>
+
+            <h2>Dataset description</h2>
+
+            <ul>
+                <li>
+                    <strong>Source:</strong>
+                    Lost &amp; Found Matcher campus dataset provided
+                    for the course project
+                    (file <code>lost_and_found_matcher_1000_rows_nulls-v2.csv</code>).
+                </li>
+
+                <li>
+                    <strong>Size:</strong>
+                    1000 rows and 6 columns.
+                </li>
+
+                <li>
+                    <strong>Columns:</strong>
+                    record_id, report_type, item_name, category,
+                    location, date_reported.
+                </li>
+
+                <li>
+                    <strong>Period:</strong>
+                    1 August 2026 to 17 November 2026.
+                </li>
+            </ul>
+
+            <div class="table-wrap">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Column</th>
+                            <th>Missing values</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr><td>record_id</td><td>0</td></tr>
+                        <tr><td>report_type</td><td>32</td></tr>
+                        <tr><td>item_name</td><td>86</td></tr>
+                        <tr><td>category</td><td>66</td></tr>
+                        <tr><td>location</td><td>103</td></tr>
+                        <tr><td>date_reported</td><td>32</td></tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <h3>Cleaning steps</h3>
+
+            <ul>
+                <li>
+                    Removed extra spaces and checked for duplicate
+                    rows and duplicate record IDs (none found).
+                </li>
+
+                <li>
+                    Fixed item names written in different cases
+                    (50 spellings became 29 items).
+                </li>
+
+                <li>
+                    Converted <code>date_reported</code> to a date type.
+                </li>
+
+                <li>
+                    Kept missing values as NULL; each chart skips
+                    only the rows missing the column it uses.
+                </li>
+            </ul>
+
+        </section>
+
+        <!-- Charts and Insights -->
+
+        <section>
+
+            <h2>Charts and insights</h2>
+
+            <div class="chart-grid">
+
+                <!-- Chart 1 -->
+
+                <article class="chart">
+
+                    <h3>Reports per category</h3>
+
+                    <img src="assets/chart1_category.png"
+                        alt="Bar chart of reports per category, with Electronics the longest bar">
+
+                    <p class="insight">
+                        <strong>Insight:</strong>
+                        Electronics is the most reported category
+                        with 249 reports (25% of the 991 reports
+                        with a known category), followed by
+                        Stationery (176) and Accessories (139).
+                        Wallet, Documents and Bottle each have
+                        under 30, so a matcher should prioritise
+                        electronics and stationery first.
+                    </p>
+
+                </article>
+
+                <!-- Chart 2 -->
+
+                <article class="chart">
+
+                    <h3>Lost vs Found</h3>
+
+                    <img src="assets/chart2_type.png"
+                        alt="Bar chart comparing Lost and Found report counts">
+
+                    <p class="insight">
+                        <strong>Insight:</strong>
+                        Found (488) and Lost (480) reports are
+                        almost equal. That is encouraging for
+                        matching: for roughly every lost item
+                        there is a found report to compare it
+                        with. 32 reports have no type.
+                    </p>
+
+                </article>
+
+                <!-- Chart 3 -->
+
+                <article class="chart">
+
+                    <h3>Top 10 locations</h3>
+
+                    <img src="assets/chart3_location.png"
+                        alt="Horizontal bar chart of the ten locations with the most reports">
+
+                    <p class="insight">
+                        <strong>Insight:</strong>
+                        Cafeteria leads with 58 reports, then
+                        Basketball Court (52) and Computer Lab (50).
+                        The top ten spots are close together, so
+                        there is no single hot spot, but food,
+                        sports and lab areas lead. 'Library' and
+                        'Central Library' (and 'Computer Lab' /
+                        'Computer Lab 2') are stored as separate
+                        places because the data does not say
+                        they are the same.
+                    </p>
+
+                </article>
+
+                <!-- Chart 4 -->
+
+                <article class="chart">
+
+                    <h3>Monthly trend</h3>
+
+                    <img src="assets/chart4_month.png"
+                        alt="Line chart of Lost and Found reports per month from August to November 2026">
+
+                    <p class="insight">
+                        <strong>Insight:</strong>
+                        Lost and Found move together at about
+                        130 reports a month from August to October.
+                        November looks lower only because the
+                        data stops on 17 November (the chart
+                        counts 146 reports with a known type
+                        that month). Lost reports peak in
+                        September (139).
+                    </p>
+
+                </article>
+
+                <!-- Chart 5 -->
+
+                <article class="chart">
+
+                    <h3>Top 10 items</h3>
+
+                    <img src="assets/chart5_items.png"
+                        alt="Horizontal bar chart of the ten most reported items">
+
+                    <p class="insight">
+                        <strong>Insight:</strong>
+                        Tiffin Box is the most reported item
+                        (42 reports), then Handbag and Glasses
+                        (40 each). The top ten range only from
+                        35 to 42, so reports are spread evenly
+                        across the 29 item types and no single
+                        item dominates.
+                    </p>
+
+                </article>
+
+                <!-- Chart 6 -->
+
+                <article class="chart">
+
+                    <h3>Missing values</h3>
+
+                    <img src="assets/chart6_missing.png"
+                        alt="Bar chart of missing values in each column of the raw data">
+
+                    <p class="insight">
+                        <strong>Insight:</strong>
+                        Location has the most gaps (103, 10.3%
+                        of rows), then item_name (86), category
+                        (66), and report_type and date_reported
+                        (32 each). record_id is complete.
+                        Because we cannot tell why they are
+                        missing, we kept them as NULL instead
+                        of filling them with the most common
+                        value, which would have invented reports.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Key Findings -->
+
+        <section>
+
+            <h2>Key findings</h2>
+
+            <ol>
+
+                <li>
+                    The dataset has 1000 reports, 480 lost and
+                    488 found, between 1 Aug and 17 Nov 2026.
+                </li>
+
+                <li>
+                    Electronics (249) and Stationery (176)
+                    make up 43% of reports with a known category.
+                </li>
+
+                <li>
+                    Cafeteria, Basketball Court and Computer Lab
+                    are the busiest locations, but all top
+                    locations are close in count.
+                </li>
+
+                <li>
+                    Reports arrive at a steady rate
+                    (about 274, 275 and 269 per month
+                    for Aug, Sep, Oct).
+                </li>
+
+                <li>
+                    The database finds 119 possible Lost-to-Found
+                    pairs (same item, same location, found on or
+                    after the lost date) — a starting list for
+                    staff to confirm.
+                </li>
+
+                <li>
+                    Missing data is highest for location (10.3%);
+                    it was kept as NULL and excluded from each
+                    chart, not imputed.
+                </li>
+
+            </ol>
+
+        </section>
+
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>

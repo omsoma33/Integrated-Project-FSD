@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Home | Lost &amp; Found Matcher</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <a class="brand" href="index.html">
+            Lost &amp; Found Matcher
+        </a>
+
+        <button id="menuBtn" class="icon-btn"
+            aria-label="Toggle menu" aria-expanded="false">
+            &#9776;
+        </button>
+
+        <nav id="nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="database.html">Database</a></li>
+                <li><a href="analysis.html">Analysis</a></li>
+                <li><a href="team.html">Team</a></li>
+            </ul>
+        </nav>
+
+        <button id="themeBtn" class="icon-btn"
+            aria-label="Toggle dark mode">
+            &#9790;
+        </button>
+
+    </header>
+
+    <main>
+
+        <section class="hero">
+
+            <h1>Lost &amp; Found Matcher</h1>
+
+            <p class="lead">
+                A campus database that records lost and found reports
+                so that staff can match a lost item with a found one.
+            </p>
+
+            <p>
+                <a class="btn" href="database.html">See the Database</a>
+                <a class="btn secondary" href="analysis.html">See the Analysis</a>
+            </p>
+
+        </section>
+
+        <section>
+
+            <h2>Problem statement</h2>
+
+            <p>
+                On a busy campus, students report lost items at one desk
+                and staff receive found items at another. The two lists
+                are never compared, so owners rarely get their things back.
+                This project stores 1000 reports in a normalised MySQL
+                database, analyses where and when items go missing,
+                and shows both on this website.
+            </p>
+
+        </section>
+
+        <section>
+
+            <h2>Project at a glance</h2>
+
+            <div class="cards">
+
+                <article class="card">
+                    <h3>1000</h3>
+                    <p>reports in the dataset</p>
+                </article>
+
+                <article class="card">
+                    <h3>4</h3>
+                    <p>tables after normalisation (BCNF)</p>
+                </article>
+
+                <article class="card">
+                    <h3>7</h3>
+                    <p>SQL queries with output</p>
+                </article>
+
+                <article class="card">
+                    <h3>6</h3>
+                    <p>charts with written insights</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section>
+
+            <h2>Team members</h2>
+
+            <div class="table-wrap">
+
+                <table class="">
+
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>PRN</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>YOGITA YEDUR</td>
+                            <td>SCFU125108</td>
+                        </tr>
+
+                        <tr>
+                            <td>PRIYANKA SAHAJRAO</td>
+                            <td>SCFU124088</td>
+                        </tr>
+
+                        <tr>
+                            <td>RAJANI CHAVAN</td>
+                            <td>SCFU125115</td>
+                        </tr>
+
+                        <tr>
+                            <td>OM SOMA</td>
+                            <td>SCFU125125</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <section>
+
+            <h2>Courses connected</h2>
+
+            <ul>
+                <li>
+                    <strong>DBMS (SC2110):</strong>
+                    ER diagram, normalisation, MySQL schema and data.
+                </li>
+
+                <li>
+                    <strong>EDADV:</strong>
+                    cleaning, exploratory analysis and charts.
+                </li>
+
+                <li>
+                    <strong>FSD I:</strong>
+                    this website.
+                </li>
+            </ul>
+
+        </section>
+
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>

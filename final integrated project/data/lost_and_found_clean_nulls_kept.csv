@@ -1,0 +1,1001 @@
+record_id,report_type,item_name,category,location,date_reported
+R0001,Found,Notebook,Stationery,Classroom C1,2026-10-21
+R0002,Lost,Sunglasses,Accessories,Hostel Entrance,2026-08-15
+R0003,Lost,Bluetooth Speaker,Electronics,Main Parking,2026-08-04
+R0004,Found,Calculator,Electronics,Classroom B2,2026-11-03
+R0005,Found,Phone Charger,Electronics,Hostel Common Room,2026-09-05
+R0006,Found,Pencil Pouch,Stationery,Basketball Court,2026-09-01
+R0007,Found,Notebook,Stationery,Cafeteria,2026-08-29
+R0008,Lost,Notebook,Stationery,,2026-08-18
+R0009,Found,Scarf,Clothing,Cafeteria,2026-11-03
+R0010,Lost,USB Drive,Electronics,,2026-08-14
+R0011,,USB Drive,,Block A,
+R0012,Found,Power Bank,Electronics,Main Parking,2026-11-03
+R0013,Found,Sunglasses,Accessories,Cafeteria,2026-10-09
+R0014,Lost,,Bags,Computer Lab,2026-08-12
+R0015,Lost,Keys,Keys,Hostel Common Room,2026-10-15
+R0016,Found,Keys,Keys,Basketball Court,2026-09-24
+R0017,Found,Lunch Box,Container,College Bus Stop,2026-08-05
+R0018,Lost,Tiffin Box,Container,Block A,2026-08-04
+R0019,Lost,Earbuds Case,,,2026-08-12
+R0020,Lost,,Electronics,Classroom B2,2026-08-28
+R0021,Lost,Calculator,Electronics,Classroom C1,2026-08-30
+R0022,Found,Notebook,Stationery,Cafeteria,2026-10-04
+R0023,Lost,Geometry Box,Stationery,Canteen,2026-10-17
+R0024,Found,Geometry Box,,Basketball Court,2026-08-04
+R0025,Found,Sunglasses,Accessories,,2026-10-11
+R0026,Found,Pencil Pouch,Stationery,Library,2026-08-26
+R0027,Lost,Power Bank,Electronics,Classroom C1,2026-10-31
+R0028,Found,Drawing Book,Stationery,Classroom C1,2026-10-23
+R0029,Lost,Bluetooth Speaker,Electronics,Main Parking,2026-10-29
+R0030,Lost,Handbag,Bags,Room 204,2026-10-09
+R0031,Lost,,Books,Basketball Court,2026-09-23
+R0032,Found,,Container,Hostel Entrance,2026-08-29
+R0033,Found,Wrist Watch,Accessories,Central Library,2026-09-27
+R0034,Found,Backpack,Bags,Central Library,2026-10-15
+R0035,Found,Wrist Watch,Accessories,Cafeteria,2026-09-05
+R0036,Lost,Diary,Stationery,Room 105,2026-11-12
+R0037,Lost,Geometry Box,Stationery,Basketball Court,2026-08-01
+R0038,Found,Diary,Stationery,Hostel Entrance,2026-11-06
+R0039,Lost,,Electronics,,2026-11-12
+R0040,Lost,Drawing Book,Stationery,Canteen,2026-08-21
+R0041,Found,Sports Shoes,Clothing,Library,2026-10-29
+R0042,Found,Glasses,Accessories,Computer Lab,2026-09-24
+R0043,Found,Tiffin Box,Container,Basketball Court,2026-09-13
+R0044,Found,Keys,Keys,Classroom B2,2026-09-05
+R0045,Found,Bluetooth Speaker,Electronics,Auditorium,2026-08-20
+R0046,Found,Student ID Card,Documents,Central Library,2026-08-28
+R0047,Found,Umbrella,Accessories,Cafeteria,2026-11-06
+R0048,Lost,,Container,Canteen,2026-09-13
+R0049,Found,Diary,Stationery,Block A,2026-08-14
+R0050,Found,,Clothing,Room 204,2026-08-12
+R0051,Lost,Raincoat,Clothing,Design Lab,2026-09-18
+R0052,Lost,Keys,Keys,Sports Ground,2026-08-13
+R0053,Found,Umbrella,Accessories,Computer Lab 2,2026-09-15
+R0054,Lost,Sports Shoes,Clothing,Room 105,2026-11-17
+R0055,Lost,Lunch Box,Container,Computer Lab 2,2026-09-14
+R0056,Lost,Glasses,Accessories,Main Parking,
+R0057,Found,Sunglasses,Accessories,Classroom C1,2026-09-03
+R0058,Lost,USB Drive,Electronics,,2026-11-12
+R0059,Found,Backpack,Bags,,2026-08-06
+R0060,Found,Handbag,Bags,Cafeteria,2026-11-02
+R0061,Found,Diary,Stationery,Library,2026-09-28
+R0062,Lost,Power Bank,Electronics,Design Lab,2026-10-08
+R0063,Lost,Tiffin Box,Container,Design Lab,2026-08-16
+R0064,Lost,Sunglasses,Accessories,Block A,2026-09-18
+R0065,Found,Sports Shoes,,Central Library,2026-08-11
+R0066,Found,USB Drive,Electronics,Sports Ground,2026-10-10
+R0067,Found,Phone Charger,Electronics,,2026-09-07
+R0068,Found,Sports Shoes,Clothing,Room 204,2026-11-15
+R0069,Lost,Tiffin Box,Container,Auditorium,2026-10-20
+R0070,Found,Sports Shoes,Clothing,Library,2026-10-19
+R0071,Found,Headphones,Electronics,College Bus Stop,2026-09-16
+R0072,Lost,Glasses,Accessories,Main Parking,2026-10-13
+R0073,,,Clothing,Block A,2026-08-25
+R0074,Found,,Electronics,Cafeteria,2026-10-30
+R0075,Lost,Bluetooth Speaker,Electronics,Cafeteria,2026-08-09
+R0076,Found,Phone Charger,Electronics,College Bus Stop,2026-08-06
+R0077,Found,Umbrella,Accessories,Design Lab,2026-10-24
+R0078,Lost,Phone Charger,Electronics,Basketball Court,2026-08-30
+R0079,Found,Glasses,Accessories,Hostel Common Room,2026-11-07
+R0080,Lost,Sunglasses,Accessories,Cafeteria,2026-09-07
+R0081,Lost,Notebook,,Central Library,2026-08-11
+R0082,Lost,Power Bank,Electronics,Canteen,2026-08-30
+R0083,Lost,Geometry Box,Stationery,Room 204,2026-08-13
+R0084,Lost,Sunglasses,Accessories,Computer Lab,2026-09-18
+R0085,Lost,Handbag,Bags,Computer Lab,2026-09-05
+R0086,Lost,Pencil Pouch,Stationery,Computer Lab 2,2026-09-28
+R0087,Lost,Umbrella,Accessories,Main Parking,2026-10-21
+R0088,Lost,Wrist Watch,Accessories,,2026-11-15
+R0089,Found,Drawing Book,Stationery,Basketball Court,2026-09-16
+R0090,Found,Handbag,Bags,Sports Ground,2026-08-21
+R0091,Lost,Calculator,Electronics,Room 204,2026-09-17
+R0092,Found,Backpack,Bags,Auditorium,2026-09-15
+R0093,Found,Scarf,Clothing,Cafeteria,2026-08-27
+R0094,Lost,Tiffin Box,Container,Sports Ground,2026-10-25
+R0095,Found,Wrist Watch,Accessories,Sports Ground,2026-09-04
+R0096,Found,Sunglasses,Accessories,Computer Lab,2026-10-29
+R0097,Lost,Calculator,Electronics,Sports Ground,
+R0098,Lost,Raincoat,Clothing,College Bus Stop,2026-10-22
+R0099,,Lunch Box,Container,,2026-08-10
+R0100,Found,Scarf,Clothing,Seminar Hall,
+R0101,Lost,,Electronics,Cafeteria,2026-10-21
+R0102,Lost,Sunglasses,Accessories,Sports Ground,2026-08-22
+R0103,Lost,Scarf,Clothing,Design Lab,2026-10-08
+R0104,Found,Earbuds Case,Electronics,Room 105,2026-11-02
+R0105,Found,Student ID Card,Documents,Canteen,2026-09-01
+R0106,Lost,Headphones,Electronics,Auditorium,2026-08-21
+R0107,Found,Headphones,Electronics,College Bus Stop,2026-09-29
+R0108,Lost,Tiffin Box,Container,,2026-09-18
+R0109,Found,Wrist Watch,Accessories,Classroom C1,2026-09-04
+R0110,Found,Umbrella,Accessories,College Bus Stop,2026-10-21
+R0111,Lost,Library Book,Books,Library,2026-10-28
+R0112,Found,,Container,Room 105,2026-10-11
+R0113,Lost,Earbuds Case,Electronics,Auditorium,2026-08-29
+R0114,Found,Glasses,Accessories,Canteen,2026-10-27
+R0115,Lost,Wrist Watch,Accessories,Room 204,2026-09-11
+R0116,Found,Lunch Box,Container,Cafeteria,2026-11-16
+R0117,Found,Scarf,Clothing,Seminar Hall,2026-11-07
+R0118,Found,Power Bank,Electronics,,2026-11-08
+R0119,Found,Keys,Keys,Computer Lab 2,2026-08-08
+R0120,Found,Notebook,Stationery,Seminar Hall,2026-08-30
+R0121,Lost,Keys,Keys,Computer Lab,2026-11-14
+R0122,Lost,Tiffin Box,Container,Computer Lab 2,2026-08-05
+R0123,Found,Power Bank,Electronics,,2026-11-12
+R0124,Found,Backpack,Bags,Computer Lab,2026-09-10
+R0125,Found,Sports Shoes,Clothing,College Bus Stop,2026-09-21
+R0126,Lost,Wrist Watch,Accessories,Central Library,2026-09-04
+R0127,Lost,Handbag,Bags,Design Lab,2026-08-09
+R0128,Lost,Sports Shoes,Clothing,Basketball Court,2026-08-28
+R0129,,Scarf,Clothing,Hostel Entrance,2026-10-12
+R0130,Found,Geometry Box,Stationery,Canteen,
+R0131,Found,Wrist Watch,Accessories,Hostel Entrance,2026-09-10
+R0132,Found,USB Drive,,Sports Ground,2026-08-28
+R0133,Found,Backpack,Bags,Canteen,2026-10-23
+R0134,Lost,Sunglasses,Accessories,Room 204,2026-10-03
+R0135,Found,USB Drive,Electronics,Computer Lab,2026-09-20
+R0136,Found,Library Book,Books,Computer Lab,
+R0137,Lost,Glasses,Accessories,,2026-09-28
+R0138,Lost,USB Drive,Electronics,Classroom A1,2026-08-19
+R0139,Lost,Student ID Card,Documents,Canteen,2026-09-03
+R0140,Lost,Raincoat,Clothing,,2026-08-18
+R0141,Lost,Student ID Card,Documents,Computer Lab 2,2026-09-01
+R0142,Found,Earbuds Case,Electronics,Central Library,2026-11-04
+R0143,Found,Wrist Watch,Accessories,Basketball Court,2026-10-11
+R0144,Found,Sports Shoes,Clothing,Classroom A1,2026-10-08
+R0145,Found,Wrist Watch,Accessories,Auditorium,2026-09-03
+R0146,Lost,Notebook,Stationery,Classroom C1,2026-11-04
+R0147,Lost,Umbrella,Accessories,Room 105,2026-10-14
+R0148,Lost,Drawing Book,Stationery,Sports Ground,2026-09-24
+R0149,Lost,Phone Charger,Electronics,Sports Ground,2026-10-14
+R0150,Found,Calculator,Electronics,Classroom B2,2026-09-21
+R0151,Found,Backpack,Bags,Computer Lab,2026-09-16
+R0152,Lost,,Stationery,Main Parking,
+R0153,Lost,Sunglasses,Accessories,Computer Lab,2026-08-18
+R0154,Found,Umbrella,Accessories,Classroom B2,2026-10-05
+R0155,Found,Sports Shoes,Clothing,Canteen,2026-10-03
+R0156,Lost,,Bottle,Computer Lab,
+R0157,Found,Power Bank,Electronics,Computer Lab 2,2026-11-05
+R0158,Lost,Calculator,Electronics,,2026-08-07
+R0159,Found,Phone Charger,Electronics,Library,2026-08-15
+R0160,Lost,,Accessories,College Bus Stop,2026-08-20
+R0161,Found,Raincoat,Clothing,Block A,2026-10-20
+R0162,Found,Diary,Stationery,,2026-08-21
+R0163,Lost,Wrist Watch,Accessories,Room 105,2026-11-10
+R0164,Found,Pencil Pouch,Stationery,Hostel Entrance,2026-10-27
+R0165,Lost,Wallet,Wallet,,2026-09-24
+R0166,Found,Pencil Pouch,Stationery,Cafeteria,2026-10-16
+R0167,Found,Wrist Watch,Accessories,Room 204,2026-08-09
+R0168,Found,Sports Shoes,Clothing,Canteen,2026-09-19
+R0169,Lost,,Stationery,Hostel Common Room,2026-09-18
+R0170,Found,USB Drive,Electronics,Basketball Court,2026-10-16
+R0171,Found,Phone Charger,Electronics,Central Library,2026-09-29
+R0172,,Lunch Box,Container,Block A,2026-10-07
+R0173,Found,Backpack,Bags,Seminar Hall,2026-09-02
+R0174,Lost,Water Bottle,Bottle,Design Lab,2026-10-10
+R0175,Found,Keys,Keys,,2026-08-02
+R0176,Found,Glasses,Accessories,Seminar Hall,2026-10-27
+R0177,Found,Drawing Book,Stationery,Auditorium,2026-11-01
+R0178,Lost,Water Bottle,Bottle,Main Parking,2026-08-15
+R0179,Found,Tiffin Box,Container,Basketball Court,2026-10-27
+R0180,Lost,Bluetooth Speaker,Electronics,Cafeteria,2026-10-08
+R0181,Found,Diary,Stationery,Canteen,2026-11-05
+R0182,Found,Glasses,Accessories,Canteen,2026-09-04
+R0183,Lost,Earbuds Case,,Seminar Hall,2026-11-07
+R0184,Lost,Student ID Card,Documents,Main Parking,2026-10-22
+R0185,Lost,Sports Shoes,Clothing,Design Lab,2026-09-13
+R0186,Found,Diary,Stationery,Hostel Entrance,2026-08-15
+R0187,Found,Student ID Card,Documents,Block A,2026-09-07
+R0188,Lost,,Documents,Computer Lab,2026-09-25
+R0189,Lost,Umbrella,Accessories,Room 105,2026-08-21
+R0190,Found,Phone Charger,Electronics,Canteen,2026-09-28
+R0191,Found,,Documents,Design Lab,2026-08-01
+R0192,Lost,Power Bank,Electronics,Computer Lab 2,2026-11-01
+R0193,Lost,Geometry Box,Stationery,Library,2026-11-01
+R0194,Lost,Sunglasses,Accessories,College Bus Stop,2026-09-03
+R0195,Found,,Bags,Block A,2026-10-04
+R0196,Found,Glasses,Accessories,Room 105,2026-11-06
+R0197,Found,Lunch Box,Container,Basketball Court,
+R0198,Found,Diary,Stationery,Seminar Hall,2026-10-04
+R0199,Lost,Raincoat,Clothing,Room 204,2026-08-14
+R0200,Lost,Student ID Card,Documents,Central Library,2026-10-20
+R0201,Lost,Keys,Keys,Room 204,2026-09-08
+R0202,Found,,Electronics,Hostel Entrance,2026-11-16
+R0203,Found,,Electronics,Hostel Entrance,2026-10-21
+R0204,Lost,Wallet,,Room 105,2026-10-04
+R0205,Found,Bluetooth Speaker,Electronics,Hostel Common Room,2026-10-17
+R0206,,Sunglasses,Accessories,Auditorium,2026-08-26
+R0207,Found,Notebook,Stationery,Hostel Common Room,2026-08-20
+R0208,Found,Raincoat,Clothing,Design Lab,2026-09-17
+R0209,,Library Book,Books,Room 204,2026-11-06
+R0210,Found,Scarf,Clothing,Hostel Entrance,2026-08-21
+R0211,Found,Sports Shoes,Clothing,Hostel Entrance,2026-10-09
+R0212,Found,Pencil Pouch,Stationery,Computer Lab 2,2026-11-08
+R0213,Found,Power Bank,,Hostel Entrance,2026-10-07
+R0214,Found,USB Drive,Electronics,Library,2026-08-01
+R0215,Found,Power Bank,Electronics,Block A,2026-10-16
+R0216,Lost,Sports Shoes,Clothing,Central Library,2026-09-11
+R0217,Found,Scarf,Clothing,Computer Lab,2026-10-02
+R0218,Lost,Diary,Stationery,,2026-08-03
+R0219,Lost,Diary,Stationery,Sports Ground,2026-08-15
+R0220,Lost,Handbag,Bags,Computer Lab,2026-09-16
+R0221,Found,Bluetooth Speaker,Electronics,Room 204,2026-11-15
+R0222,Found,Raincoat,Clothing,Block A,2026-11-12
+R0223,Found,Keys,Keys,Hostel Common Room,2026-09-09
+R0224,Found,Tiffin Box,Container,,2026-08-31
+R0225,Found,Raincoat,,Room 105,2026-08-08
+R0226,Found,Library Book,Books,Computer Lab,2026-08-31
+R0227,Found,Phone Charger,Electronics,Block A,2026-10-12
+R0228,Found,Raincoat,Clothing,Hostel Common Room,2026-08-11
+R0229,Lost,Power Bank,Electronics,Classroom B2,2026-08-11
+R0230,Lost,Keys,Keys,Cafeteria,2026-11-02
+R0231,Lost,Tiffin Box,Container,Library,2026-10-02
+R0232,Found,Backpack,,Main Parking,2026-11-13
+R0233,Lost,USB Drive,Electronics,Canteen,2026-08-09
+R0234,Lost,,Bags,,2026-11-06
+R0235,Found,Wallet,Wallet,Main Parking,
+R0236,Lost,USB Drive,Electronics,Library,2026-11-07
+R0237,Found,Pencil Pouch,Stationery,Basketball Court,2026-08-17
+R0238,,Student ID Card,Documents,Classroom C1,2026-08-17
+R0239,Found,Wrist Watch,Accessories,Computer Lab 2,2026-10-24
+R0240,Lost,Glasses,Accessories,Computer Lab 2,2026-09-30
+R0241,Found,Lunch Box,Container,Canteen,2026-10-10
+R0242,Found,Bluetooth Speaker,,Classroom B2,2026-08-22
+R0243,Found,Sunglasses,Accessories,Room 105,2026-09-03
+R0244,Lost,Phone Charger,Electronics,Central Library,2026-10-07
+R0245,,Glasses,Accessories,Cafeteria,2026-10-17
+R0246,Lost,Keys,Keys,Computer Lab,2026-09-24
+R0247,Found,Phone Charger,Electronics,Hostel Common Room,2026-08-28
+R0248,Lost,,Stationery,Classroom B2,2026-10-09
+R0249,Found,Drawing Book,Stationery,Hostel Entrance,2026-11-05
+R0250,Lost,Wallet,Wallet,College Bus Stop,2026-11-02
+R0251,Lost,Wrist Watch,Accessories,Classroom A1,2026-10-28
+R0252,Lost,Wrist Watch,Accessories,Basketball Court,2026-08-26
+R0253,Found,Raincoat,Clothing,Room 105,2026-10-31
+R0254,Lost,Headphones,Electronics,College Bus Stop,2026-09-09
+R0255,Lost,Raincoat,Clothing,Canteen,2026-09-21
+R0256,Lost,Earbuds Case,Electronics,Block A,2026-10-25
+R0257,Found,Library Book,Books,Auditorium,2026-10-23
+R0258,Lost,Raincoat,Clothing,Block A,2026-09-17
+R0259,Lost,,Books,Classroom B2,2026-09-26
+R0260,Found,Wrist Watch,Accessories,Hostel Common Room,2026-10-06
+R0261,Found,Student ID Card,Documents,Classroom A1,2026-09-27
+R0262,Found,Sports Shoes,Clothing,,2026-08-16
+R0263,Lost,Notebook,Stationery,Cafeteria,2026-09-01
+R0264,Lost,Handbag,Bags,,2026-08-29
+R0265,Lost,,Stationery,Computer Lab,2026-08-09
+R0266,Found,Headphones,Electronics,,2026-09-13
+R0267,Lost,USB Drive,Electronics,Hostel Entrance,2026-08-03
+R0268,Lost,Power Bank,Electronics,Block A,2026-10-15
+R0269,Found,Phone Charger,Electronics,Hostel Entrance,2026-10-10
+R0270,Lost,Library Book,Books,Hostel Common Room,2026-08-30
+R0271,Lost,Diary,Stationery,Basketball Court,2026-10-15
+R0272,Lost,Raincoat,Clothing,,2026-08-29
+R0273,Found,Wrist Watch,Accessories,Canteen,2026-08-01
+R0274,Lost,,Books,Canteen,2026-08-10
+R0275,Lost,Raincoat,Clothing,Main Parking,2026-10-30
+R0276,Lost,Water Bottle,Bottle,Classroom A1,2026-10-20
+R0277,Lost,Bluetooth Speaker,Electronics,Design Lab,2026-08-08
+R0278,Found,Pencil Pouch,Stationery,Auditorium,2026-08-30
+R0279,Found,Phone Charger,Electronics,Basketball Court,2026-08-09
+R0280,Found,Geometry Box,Stationery,Classroom A1,2026-08-05
+R0281,Lost,Keys,Keys,Library,2026-09-12
+R0282,Found,Lunch Box,Container,Computer Lab,2026-08-10
+R0283,Found,Keys,Keys,Hostel Common Room,2026-10-05
+R0284,Found,,,Block A,2026-08-31
+R0285,Lost,Phone Charger,Electronics,Computer Lab,2026-09-05
+R0286,Lost,Raincoat,Clothing,,2026-10-25
+R0287,Lost,Glasses,Accessories,Library,2026-10-02
+R0288,Lost,Diary,Stationery,Library,2026-08-28
+R0289,Found,,Bags,Main Parking,2026-10-09
+R0290,Found,Water Bottle,Bottle,Hostel Common Room,2026-08-17
+R0291,Found,Glasses,Accessories,,2026-11-01
+R0292,Found,Notebook,Stationery,Seminar Hall,2026-10-13
+R0293,Found,Library Book,Books,College Bus Stop,2026-10-13
+R0294,Lost,Geometry Box,Stationery,Block A,2026-09-30
+R0295,Found,Library Book,,,2026-09-01
+R0296,Lost,Earbuds Case,,,2026-11-09
+R0297,Lost,Handbag,Bags,Hostel Entrance,2026-09-30
+R0298,Found,Diary,,,2026-11-12
+R0299,Lost,Raincoat,Clothing,Computer Lab 2,2026-09-22
+R0300,Lost,Power Bank,Electronics,Auditorium,2026-08-25
+R0301,Found,,Electronics,Hostel Common Room,2026-08-13
+R0302,Lost,Diary,Stationery,Hostel Entrance,2026-08-13
+R0303,Lost,,Keys,Room 204,2026-10-24
+R0304,Found,Tiffin Box,Container,Library,2026-09-25
+R0305,Found,Keys,Keys,Hostel Common Room,2026-09-15
+R0306,Found,Glasses,Accessories,Canteen,2026-09-24
+R0307,Lost,Calculator,Electronics,Classroom C1,2026-09-22
+R0308,Found,Headphones,Electronics,,2026-09-29
+R0309,Found,Wrist Watch,Accessories,Classroom C1,2026-11-02
+R0310,Found,Raincoat,Clothing,Cafeteria,2026-08-07
+R0311,Found,Scarf,Clothing,Auditorium,2026-10-26
+R0312,Lost,Headphones,Electronics,College Bus Stop,2026-10-23
+R0313,,Sunglasses,Accessories,Classroom C1,2026-10-22
+R0314,Found,Lunch Box,Container,,2026-08-13
+R0315,Found,Headphones,Electronics,Design Lab,2026-08-08
+R0316,Found,Water Bottle,Bottle,Room 204,2026-09-21
+R0317,Found,Wrist Watch,Accessories,Sports Ground,2026-11-02
+R0318,Found,Student ID Card,Documents,,2026-09-13
+R0319,Found,Earbuds Case,Electronics,Room 204,2026-11-11
+R0320,Lost,,Electronics,Room 204,2026-08-14
+R0321,Lost,Umbrella,Accessories,College Bus Stop,2026-09-01
+R0322,Found,Water Bottle,Bottle,,2026-08-25
+R0323,Found,Geometry Box,Stationery,Main Parking,2026-08-25
+R0324,Found,Student ID Card,Documents,Auditorium,2026-10-08
+R0325,Found,Library Book,Books,Hostel Common Room,2026-09-27
+R0326,Lost,Sports Shoes,Clothing,Cafeteria,2026-08-18
+R0327,Lost,Backpack,Bags,College Bus Stop,
+R0328,Found,Tiffin Box,,Sports Ground,2026-08-24
+R0329,Lost,Headphones,Electronics,Basketball Court,2026-09-05
+R0330,Lost,Diary,,Seminar Hall,2026-09-29
+R0331,Lost,Calculator,Electronics,Computer Lab,2026-09-01
+R0332,Found,Drawing Book,,Seminar Hall,2026-08-10
+R0333,,Pencil Pouch,Stationery,Room 105,2026-09-26
+R0334,Lost,Pencil Pouch,Stationery,Computer Lab 2,2026-11-12
+R0335,Lost,Raincoat,Clothing,Room 204,2026-10-10
+R0336,Lost,Library Book,Books,Computer Lab 2,2026-08-13
+R0337,Lost,Scarf,Clothing,Basketball Court,2026-08-07
+R0338,Found,Notebook,Stationery,Canteen,2026-10-23
+R0339,Found,Phone Charger,Electronics,Classroom A1,2026-10-09
+R0340,Found,,Stationery,Design Lab,2026-11-16
+R0341,Found,Phone Charger,Electronics,Design Lab,2026-08-02
+R0342,Lost,Scarf,Clothing,Computer Lab,2026-08-12
+R0343,Lost,Phone Charger,Electronics,Hostel Entrance,2026-11-05
+R0344,Lost,Lunch Box,Container,Main Parking,2026-11-17
+R0345,Lost,Earbuds Case,Electronics,Main Parking,2026-08-31
+R0346,Lost,Scarf,Clothing,Seminar Hall,2026-08-22
+R0347,Found,Library Book,Books,Sports Ground,2026-09-22
+R0348,Lost,Bluetooth Speaker,Electronics,Canteen,2026-10-02
+R0349,Found,Wallet,Wallet,Classroom B2,2026-10-01
+R0350,Found,,,Hostel Common Room,2026-08-28
+R0351,Found,Raincoat,Clothing,Hostel Common Room,2026-09-21
+R0352,Lost,Raincoat,Clothing,Sports Ground,2026-08-08
+R0353,Lost,USB Drive,Electronics,Basketball Court,2026-08-22
+R0354,Lost,Handbag,Bags,Classroom B2,2026-09-18
+R0355,Found,Handbag,Bags,Computer Lab 2,2026-08-01
+R0356,Lost,Sports Shoes,Clothing,,2026-09-19
+R0357,,Pencil Pouch,Stationery,Room 105,2026-09-03
+R0358,Lost,Glasses,Accessories,Computer Lab,2026-11-09
+R0359,Lost,Sunglasses,Accessories,Computer Lab,2026-11-09
+R0360,Found,Tiffin Box,Container,Main Parking,2026-09-28
+R0361,Found,Library Book,,Canteen,2026-09-06
+R0362,Found,Drawing Book,Stationery,Seminar Hall,2026-09-24
+R0363,Lost,Handbag,Bags,Basketball Court,2026-10-29
+R0364,Found,Sports Shoes,Clothing,Classroom A1,2026-11-02
+R0365,Found,Pencil Pouch,Stationery,Room 204,2026-11-09
+R0366,Found,Sports Shoes,,Central Library,2026-10-11
+R0367,Lost,,Bottle,Computer Lab 2,2026-10-24
+R0368,Lost,Notebook,Stationery,Block A,2026-10-31
+R0369,Found,Calculator,Electronics,Classroom C1,2026-10-02
+R0370,Found,Wallet,Wallet,Block A,2026-08-20
+R0371,Lost,Backpack,Bags,Cafeteria,2026-08-25
+R0372,,Keys,Keys,Library,2026-09-07
+R0373,Found,Handbag,Bags,Computer Lab,2026-08-28
+R0374,Lost,Sports Shoes,Clothing,Cafeteria,2026-08-08
+R0375,Lost,Tiffin Box,Container,Block A,2026-10-14
+R0376,Lost,Water Bottle,Bottle,Basketball Court,2026-11-03
+R0377,Found,Lunch Box,Container,Classroom A1,2026-10-09
+R0378,,Power Bank,Electronics,Seminar Hall,2026-08-08
+R0379,Lost,Sunglasses,Accessories,Classroom B2,2026-11-04
+R0380,Lost,Tiffin Box,Container,Room 105,2026-09-10
+R0381,Found,Library Book,Books,Block A,2026-08-08
+R0382,Found,Bluetooth Speaker,Electronics,Cafeteria,2026-08-07
+R0383,Found,Water Bottle,Bottle,,2026-10-14
+R0384,Lost,Phone Charger,Electronics,,2026-10-01
+R0385,Lost,Calculator,Electronics,,2026-10-04
+R0386,Found,Library Book,Books,Block A,2026-10-07
+R0387,Lost,Library Book,Books,Block A,2026-08-21
+R0388,Lost,USB Drive,Electronics,Hostel Entrance,2026-08-08
+R0389,Found,Pencil Pouch,Stationery,,2026-10-05
+R0390,Found,Calculator,Electronics,Sports Ground,2026-08-11
+R0391,Found,Calculator,Electronics,Cafeteria,2026-11-17
+R0392,Lost,Headphones,Electronics,,2026-08-24
+R0393,Found,Bluetooth Speaker,Electronics,Hostel Entrance,2026-08-09
+R0394,Lost,Phone Charger,Electronics,Classroom C1,2026-10-16
+R0395,Found,Pencil Pouch,Stationery,Classroom C1,2026-08-09
+R0396,Lost,Backpack,Bags,Main Parking,2026-10-26
+R0397,Lost,Power Bank,Electronics,Seminar Hall,2026-08-31
+R0398,Lost,,,Classroom B2,2026-09-21
+R0399,Lost,Water Bottle,Bottle,Central Library,2026-08-16
+R0400,Lost,Handbag,Bags,Hostel Common Room,2026-10-12
+R0401,Found,Keys,Keys,,2026-09-01
+R0402,Found,Calculator,Electronics,Cafeteria,2026-10-14
+R0403,Lost,,Clothing,Auditorium,2026-10-16
+R0404,Found,Handbag,Bags,Room 204,2026-08-06
+R0405,Found,USB Drive,Electronics,Design Lab,2026-10-19
+R0406,Lost,Tiffin Box,Container,,2026-08-11
+R0407,Lost,Lunch Box,Container,Classroom B2,2026-09-23
+R0408,,Water Bottle,Bottle,Library,2026-10-24
+R0409,Lost,USB Drive,Electronics,Classroom A1,2026-10-14
+R0410,Lost,Wallet,Wallet,,2026-10-12
+R0411,Found,Drawing Book,Stationery,Seminar Hall,2026-10-06
+R0412,Lost,Drawing Book,Stationery,Block A,
+R0413,Lost,Lunch Box,Container,,2026-09-03
+R0414,Found,,,Room 204,2026-08-27
+R0415,Lost,Student ID Card,Documents,Computer Lab,2026-10-25
+R0416,Found,Umbrella,Accessories,Classroom A1,2026-10-31
+R0417,Lost,,Electronics,Room 105,2026-09-10
+R0418,Found,Geometry Box,,Computer Lab,
+R0419,Lost,Drawing Book,,Room 105,2026-09-03
+R0420,Found,Library Book,Books,,2026-09-20
+R0421,Lost,Sports Shoes,Clothing,Cafeteria,2026-08-17
+R0422,Lost,Student ID Card,,Auditorium,2026-10-25
+R0423,Found,,Electronics,Canteen,2026-10-22
+R0424,Lost,Wrist Watch,Accessories,,2026-09-08
+R0425,Found,Wallet,Wallet,Central Library,2026-09-28
+R0426,Found,Library Book,Books,Library,2026-09-10
+R0427,Found,,Electronics,Classroom C1,2026-11-05
+R0428,Lost,Scarf,Clothing,Block A,2026-08-10
+R0429,Lost,Wallet,Wallet,Classroom C1,2026-08-02
+R0430,Lost,Sports Shoes,Clothing,,2026-09-28
+R0431,Found,Library Book,Books,Main Parking,2026-10-19
+R0432,Found,Drawing Book,Stationery,Auditorium,2026-10-12
+R0433,Found,Water Bottle,Bottle,Central Library,2026-08-13
+R0434,Lost,Power Bank,Electronics,Computer Lab 2,2026-08-10
+R0435,Lost,Geometry Box,Stationery,Classroom B2,2026-10-08
+R0436,Lost,,Stationery,Computer Lab 2,2026-08-28
+R0437,Lost,Phone Charger,Electronics,Seminar Hall,2026-10-04
+R0438,Found,Notebook,Stationery,Hostel Common Room,2026-09-03
+R0439,Lost,,Keys,Library,2026-08-17
+R0440,Lost,Notebook,Stationery,Room 204,2026-09-14
+R0441,Lost,Pencil Pouch,Stationery,Library,2026-08-09
+R0442,Found,Umbrella,Accessories,Canteen,2026-09-01
+R0443,Found,Umbrella,Accessories,Room 105,2026-09-17
+R0444,Found,Lunch Box,Container,Block A,2026-09-06
+R0445,Found,Scarf,Clothing,Classroom B2,2026-08-21
+R0446,Found,,Electronics,Computer Lab,2026-09-26
+R0447,Found,Power Bank,Electronics,College Bus Stop,2026-11-15
+R0448,Lost,Scarf,Clothing,Block A,2026-10-09
+R0449,Lost,Headphones,,Classroom B2,2026-10-30
+R0450,Found,Calculator,Electronics,,2026-09-08
+R0451,Found,Phone Charger,Electronics,Cafeteria,2026-10-18
+R0452,Lost,Lunch Box,Container,Sports Ground,2026-11-12
+R0453,Found,Umbrella,Accessories,College Bus Stop,2026-10-23
+R0454,Lost,Calculator,Electronics,Room 105,2026-10-07
+R0455,Lost,,Stationery,Auditorium,2026-08-02
+R0456,Found,Calculator,Electronics,Design Lab,2026-10-25
+R0457,,Lunch Box,Container,Design Lab,2026-11-13
+R0458,Lost,Notebook,Stationery,Sports Ground,2026-10-10
+R0459,Found,Sunglasses,Accessories,Room 105,2026-09-08
+R0460,Found,,Stationery,Computer Lab,2026-10-24
+R0461,Found,Geometry Box,Stationery,Classroom A1,2026-08-14
+R0462,Found,Calculator,Electronics,Cafeteria,2026-08-18
+R0463,Found,Glasses,Accessories,Canteen,2026-09-03
+R0464,Found,Library Book,Books,Computer Lab 2,2026-08-15
+R0465,Found,Keys,Keys,College Bus Stop,2026-08-14
+R0466,Found,,Electronics,Hostel Common Room,2026-11-04
+R0467,Found,Wallet,Wallet,Hostel Entrance,2026-10-10
+R0468,Lost,Bluetooth Speaker,,Main Parking,2026-08-20
+R0469,Lost,Wallet,Wallet,Cafeteria,2026-09-04
+R0470,Lost,Earbuds Case,Electronics,Classroom A1,2026-09-06
+R0471,,Lunch Box,Container,,2026-10-17
+R0472,Lost,Headphones,Electronics,Canteen,2026-08-27
+R0473,Found,Sunglasses,Accessories,Library,2026-10-31
+R0474,Lost,Lunch Box,Container,Sports Ground,2026-09-13
+R0475,Lost,Umbrella,Accessories,College Bus Stop,2026-08-27
+R0476,Found,Phone Charger,Electronics,Classroom C1,2026-10-27
+R0477,Lost,Wallet,Wallet,Classroom C1,2026-10-21
+R0478,Lost,Library Book,Books,Auditorium,2026-09-03
+R0479,Found,Headphones,Electronics,Classroom C1,2026-10-04
+R0480,Found,USB Drive,Electronics,Classroom C1,2026-10-02
+R0481,Lost,Handbag,Bags,Computer Lab,2026-09-02
+R0482,Found,Pencil Pouch,Stationery,Sports Ground,2026-11-17
+R0483,Found,Geometry Box,Stationery,Main Parking,2026-08-07
+R0484,Lost,,Stationery,Canteen,2026-08-12
+R0485,Lost,Handbag,Bags,Computer Lab 2,2026-10-21
+R0486,Lost,Keys,Keys,Basketball Court,2026-09-24
+R0487,Found,Phone Charger,Electronics,Hostel Entrance,
+R0488,Found,Keys,Keys,,2026-09-05
+R0489,Found,Power Bank,Electronics,,2026-08-06
+R0490,Lost,Diary,Stationery,Room 105,2026-08-01
+R0491,Lost,Tiffin Box,Container,Classroom B2,2026-09-12
+R0492,Lost,Lunch Box,Container,Library,2026-11-07
+R0493,Lost,Sports Shoes,Clothing,Classroom B2,2026-08-17
+R0494,Found,Diary,Stationery,Sports Ground,2026-10-21
+R0495,Found,Notebook,Stationery,Room 105,2026-09-03
+R0496,Lost,Umbrella,Accessories,Hostel Entrance,2026-08-21
+R0497,Found,Raincoat,Clothing,Room 105,2026-11-03
+R0498,Found,Sunglasses,Accessories,Classroom C1,2026-09-26
+R0499,Lost,USB Drive,Electronics,Computer Lab,2026-10-10
+R0500,Found,Handbag,Bags,Room 204,2026-10-30
+R0501,Found,USB Drive,Electronics,Sports Ground,2026-09-24
+R0502,Lost,Power Bank,Electronics,Room 204,2026-10-11
+R0503,Found,,Clothing,Seminar Hall,2026-08-02
+R0504,Lost,Raincoat,Clothing,,
+R0505,Lost,Sports Shoes,Clothing,Room 204,2026-08-10
+R0506,Found,Handbag,Bags,Sports Ground,2026-10-28
+R0507,Found,USB Drive,Electronics,Cafeteria,2026-08-20
+R0508,Lost,Scarf,Clothing,Main Parking,
+R0509,Found,Library Book,Books,Sports Ground,2026-08-05
+R0510,Found,Notebook,Stationery,,2026-11-15
+R0511,Found,Student ID Card,Documents,Computer Lab 2,2026-09-17
+R0512,Found,Earbuds Case,Electronics,,2026-10-14
+R0513,Lost,Tiffin Box,Container,College Bus Stop,2026-10-10
+R0514,Lost,,Electronics,Design Lab,2026-08-19
+R0515,Found,Bluetooth Speaker,Electronics,Library,2026-09-25
+R0516,,,Bottle,Hostel Entrance,2026-08-17
+R0517,Lost,Keys,,Seminar Hall,2026-08-06
+R0518,Lost,USB Drive,Electronics,Canteen,2026-09-09
+R0519,Found,Headphones,Electronics,,2026-09-16
+R0520,Found,Bluetooth Speaker,Electronics,Classroom A1,
+R0521,Lost,,Bottle,Classroom B2,2026-08-06
+R0522,Lost,Power Bank,Electronics,Cafeteria,2026-09-15
+R0523,Found,Backpack,Bags,Hostel Common Room,2026-08-27
+R0524,Lost,Umbrella,Accessories,Central Library,2026-10-27
+R0525,Found,Raincoat,Clothing,Main Parking,2026-09-01
+R0526,Found,Water Bottle,Bottle,Sports Ground,2026-10-25
+R0527,Lost,Scarf,Clothing,Sports Ground,2026-08-14
+R0528,Found,Umbrella,Accessories,Cafeteria,2026-09-15
+R0529,Found,Tiffin Box,,Hostel Entrance,2026-11-08
+R0530,Lost,Earbuds Case,Electronics,Hostel Common Room,2026-10-11
+R0531,Lost,Pencil Pouch,Stationery,Library,2026-09-22
+R0532,Found,Power Bank,Electronics,Computer Lab,2026-10-19
+R0533,Lost,Headphones,Electronics,Classroom C1,2026-11-04
+R0534,Found,Sunglasses,,Central Library,2026-08-20
+R0535,Found,USB Drive,Electronics,Room 204,2026-08-31
+R0536,Lost,Wallet,Wallet,Computer Lab,2026-08-21
+R0537,Found,Wrist Watch,Accessories,Canteen,2026-11-11
+R0538,Found,Library Book,Books,Classroom C1,2026-11-12
+R0539,Lost,Lunch Box,Container,Cafeteria,2026-08-23
+R0540,Lost,Handbag,Bags,,2026-09-22
+R0541,Found,Glasses,Accessories,Computer Lab 2,2026-08-04
+R0542,Lost,Handbag,Bags,Main Parking,2026-08-23
+R0543,Lost,,Wallet,Classroom C1,2026-11-03
+R0544,Lost,Drawing Book,Stationery,Room 204,2026-09-12
+R0545,Lost,Lunch Box,Container,Main Parking,2026-11-09
+R0546,Lost,Geometry Box,Stationery,Library,2026-09-22
+R0547,Found,Handbag,Bags,Computer Lab 2,
+R0548,Lost,Sunglasses,Accessories,Hostel Entrance,2026-10-25
+R0549,Lost,,Keys,Basketball Court,2026-11-03
+R0550,Found,Bluetooth Speaker,Electronics,Room 204,2026-11-12
+R0551,Found,Umbrella,Accessories,Sports Ground,2026-09-01
+R0552,Found,Sports Shoes,Clothing,Hostel Entrance,
+R0553,Found,Pencil Pouch,Stationery,Central Library,2026-08-21
+R0554,Found,Tiffin Box,Container,Seminar Hall,2026-11-09
+R0555,Lost,Keys,Keys,Room 204,2026-10-29
+R0556,Found,Raincoat,Clothing,Cafeteria,2026-08-14
+R0557,Found,Diary,Stationery,Cafeteria,2026-09-18
+R0558,,Handbag,Bags,Classroom A1,2026-08-05
+R0559,Found,Umbrella,Accessories,Central Library,2026-09-30
+R0560,Found,Tiffin Box,Container,Basketball Court,2026-08-29
+R0561,Lost,Bluetooth Speaker,Electronics,Hostel Entrance,2026-08-26
+R0562,Found,Power Bank,Electronics,Hostel Entrance,2026-11-13
+R0563,Lost,Earbuds Case,,,2026-09-28
+R0564,,Drawing Book,Stationery,Sports Ground,2026-09-14
+R0565,Found,Sunglasses,Accessories,Room 204,2026-09-09
+R0566,Found,Lunch Box,Container,Hostel Common Room,2026-11-14
+R0567,Lost,Backpack,Bags,Classroom A1,2026-11-10
+R0568,Lost,Glasses,Accessories,Block A,2026-08-30
+R0569,Found,Backpack,Bags,Cafeteria,2026-08-29
+R0570,Found,Glasses,Accessories,Hostel Common Room,2026-08-04
+R0571,Lost,Drawing Book,Stationery,Library,2026-10-24
+R0572,Lost,Sunglasses,Accessories,Room 105,2026-08-25
+R0573,Found,Sports Shoes,Clothing,Classroom A1,2026-09-21
+R0574,Lost,Umbrella,Accessories,Block A,2026-09-12
+R0575,Found,Sports Shoes,Clothing,Central Library,2026-09-05
+R0576,Found,Glasses,Accessories,Hostel Common Room,2026-08-09
+R0577,Found,,Bags,Classroom B2,2026-11-07
+R0578,Lost,Tiffin Box,Container,Classroom A1,2026-09-05
+R0579,Lost,Earbuds Case,Electronics,Hostel Entrance,2026-09-14
+R0580,Lost,Sunglasses,Accessories,Computer Lab 2,2026-10-22
+R0581,Lost,Diary,Stationery,Central Library,2026-10-05
+R0582,Found,Backpack,Bags,Main Parking,2026-09-21
+R0583,Found,Diary,Stationery,Hostel Entrance,2026-10-26
+R0584,Lost,Drawing Book,Stationery,Sports Ground,2026-11-16
+R0585,Found,Notebook,Stationery,Room 204,2026-10-08
+R0586,Found,Drawing Book,Stationery,,2026-09-12
+R0587,Found,Glasses,Accessories,Basketball Court,2026-08-04
+R0588,Lost,Keys,Keys,Room 204,2026-08-15
+R0589,Found,Sunglasses,Accessories,Library,2026-09-03
+R0590,Found,Sports Shoes,Clothing,Main Parking,2026-08-23
+R0591,Lost,Drawing Book,Stationery,Cafeteria,2026-10-14
+R0592,Lost,Water Bottle,Bottle,Classroom A1,2026-09-03
+R0593,Lost,Lunch Box,Container,Classroom A1,2026-08-05
+R0594,Found,Tiffin Box,Container,Block A,2026-08-14
+R0595,Found,Water Bottle,Bottle,Room 204,2026-10-16
+R0596,Lost,Sunglasses,Accessories,College Bus Stop,2026-09-25
+R0597,Found,Wrist Watch,Accessories,Sports Ground,2026-09-14
+R0598,Lost,Water Bottle,Bottle,College Bus Stop,2026-11-02
+R0599,Lost,Drawing Book,Stationery,Room 105,2026-11-09
+R0600,Found,Tiffin Box,Container,Auditorium,2026-09-10
+R0601,Lost,Raincoat,Clothing,Computer Lab,2026-09-25
+R0602,Lost,USB Drive,,Room 105,2026-10-17
+R0603,Found,Headphones,Electronics,Library,2026-10-05
+R0604,Found,Water Bottle,Bottle,Hostel Common Room,2026-08-15
+R0605,Found,,,Classroom A1,2026-09-19
+R0606,Lost,Earbuds Case,Electronics,Classroom B2,2026-10-13
+R0607,Lost,,,Hostel Common Room,2026-08-25
+R0608,Found,Calculator,Electronics,Cafeteria,2026-09-02
+R0609,Lost,Phone Charger,Electronics,Block A,2026-08-06
+R0610,Found,Notebook,Stationery,Main Parking,2026-10-30
+R0611,Lost,Power Bank,Electronics,College Bus Stop,2026-09-25
+R0612,Lost,Earbuds Case,,Room 204,2026-08-01
+R0613,Found,Lunch Box,Container,Seminar Hall,2026-10-06
+R0614,Found,Wrist Watch,Accessories,Seminar Hall,2026-11-12
+R0615,Lost,Backpack,Bags,Classroom C1,2026-10-08
+R0616,Lost,Sunglasses,Accessories,Canteen,2026-10-27
+R0617,Found,Geometry Box,Stationery,College Bus Stop,2026-11-01
+R0618,Found,Raincoat,Clothing,Block A,2026-11-03
+R0619,Found,Tiffin Box,Container,Computer Lab,2026-11-03
+R0620,Lost,Drawing Book,Stationery,Classroom B2,2026-10-25
+R0621,Lost,Earbuds Case,Electronics,Basketball Court,2026-08-26
+R0622,Lost,,Bags,Main Parking,2026-09-16
+R0623,Lost,Keys,Keys,Classroom C1,2026-09-25
+R0624,Found,Sports Shoes,Clothing,Auditorium,2026-08-09
+R0625,Found,Backpack,Bags,Cafeteria,2026-10-25
+R0626,Found,Geometry Box,Stationery,College Bus Stop,2026-09-12
+R0627,Lost,Phone Charger,Electronics,,2026-10-19
+R0628,Found,Library Book,Books,Seminar Hall,2026-09-10
+R0629,Lost,Drawing Book,Stationery,Basketball Court,2026-10-24
+R0630,Lost,Notebook,Stationery,Computer Lab 2,2026-11-17
+R0631,Lost,Glasses,Accessories,Sports Ground,2026-08-16
+R0632,Found,Bluetooth Speaker,Electronics,Classroom A1,2026-11-01
+R0633,Lost,Keys,,Computer Lab,2026-09-08
+R0634,Lost,Wallet,Wallet,Central Library,2026-10-04
+R0635,Lost,Library Book,Books,Room 105,2026-09-09
+R0636,Found,Bluetooth Speaker,Electronics,Computer Lab 2,2026-10-25
+R0637,Lost,Power Bank,Electronics,Design Lab,2026-09-22
+R0638,Found,Pencil Pouch,Stationery,,2026-09-11
+R0639,Lost,Umbrella,Accessories,Classroom A1,2026-09-21
+R0640,Lost,Geometry Box,Stationery,Design Lab,2026-10-29
+R0641,,Wallet,Wallet,Canteen,2026-09-07
+R0642,Lost,Geometry Box,Stationery,Block A,2026-10-10
+R0643,Found,Diary,Stationery,Classroom B2,2026-08-17
+R0644,Lost,Phone Charger,Electronics,Sports Ground,2026-08-25
+R0645,Lost,Handbag,,Room 105,2026-09-23
+R0646,Lost,Water Bottle,Bottle,College Bus Stop,2026-10-25
+R0647,Found,Notebook,Stationery,Sports Ground,2026-09-18
+R0648,Found,Sunglasses,Accessories,Hostel Common Room,2026-10-26
+R0649,Found,Glasses,Accessories,Classroom A1,2026-11-04
+R0650,Found,Phone Charger,Electronics,Classroom C1,2026-08-23
+R0651,Lost,,Books,Cafeteria,2026-10-18
+R0652,Lost,Earbuds Case,Electronics,Classroom A1,2026-10-12
+R0653,Lost,Scarf,Clothing,Computer Lab 2,2026-09-08
+R0654,Lost,Geometry Box,,Main Parking,2026-09-21
+R0655,Found,Keys,Keys,,2026-10-10
+R0656,Found,Library Book,Books,Design Lab,2026-11-15
+R0657,Found,Bluetooth Speaker,Electronics,Library,2026-08-01
+R0658,Lost,USB Drive,Electronics,Central Library,2026-09-08
+R0659,Lost,Scarf,Clothing,Central Library,2026-09-06
+R0660,Found,Calculator,Electronics,Auditorium,2026-08-27
+R0661,Lost,Drawing Book,Stationery,Canteen,2026-09-25
+R0662,Found,Raincoat,Clothing,Seminar Hall,2026-11-09
+R0663,Found,Notebook,Stationery,,2026-10-14
+R0664,Lost,Umbrella,Accessories,,2026-10-17
+R0665,Found,Sunglasses,Accessories,Basketball Court,2026-10-23
+R0666,Found,Tiffin Box,Container,Basketball Court,2026-09-11
+R0667,Lost,Bluetooth Speaker,Electronics,Classroom C1,2026-09-29
+R0668,Lost,Glasses,Accessories,Room 204,2026-09-26
+R0669,Found,Diary,Stationery,,2026-09-26
+R0670,Lost,Pencil Pouch,Stationery,Hostel Common Room,2026-10-26
+R0671,Found,Power Bank,Electronics,Computer Lab 2,2026-08-28
+R0672,Lost,Bluetooth Speaker,Electronics,,2026-10-05
+R0673,Lost,Notebook,Stationery,Design Lab,2026-09-30
+R0674,Found,Calculator,Electronics,Design Lab,2026-11-10
+R0675,Found,Handbag,Bags,Seminar Hall,2026-11-10
+R0676,Found,Power Bank,Electronics,Main Parking,2026-11-03
+R0677,Lost,Library Book,Books,College Bus Stop,2026-08-22
+R0678,Lost,Raincoat,,Hostel Entrance,2026-10-24
+R0679,Lost,Wrist Watch,Accessories,,2026-08-11
+R0680,Found,Notebook,Stationery,College Bus Stop,2026-09-06
+R0681,Found,Earbuds Case,Electronics,Classroom B2,2026-10-05
+R0682,Found,Earbuds Case,Electronics,Sports Ground,2026-10-24
+R0683,Found,Handbag,,Classroom C1,2026-10-21
+R0684,Lost,Glasses,Accessories,Cafeteria,2026-10-19
+R0685,Found,Handbag,Bags,Classroom A1,2026-09-12
+R0686,Lost,Sports Shoes,,Computer Lab 2,2026-08-12
+R0687,Found,Backpack,Bags,Main Parking,2026-11-13
+R0688,Lost,Library Book,Books,Computer Lab 2,
+R0689,Lost,Backpack,Bags,,2026-08-31
+R0690,Found,Raincoat,Clothing,,2026-10-26
+R0691,Lost,Scarf,Clothing,College Bus Stop,2026-09-09
+R0692,Found,Tiffin Box,Container,Seminar Hall,2026-08-29
+R0693,Lost,Wrist Watch,,Auditorium,2026-11-12
+R0694,Lost,Handbag,Bags,Block A,2026-08-26
+R0695,Found,Power Bank,Electronics,Canteen,2026-08-19
+R0696,Found,,Bags,,2026-08-04
+R0697,Found,,Container,College Bus Stop,2026-08-06
+R0698,Lost,Handbag,Bags,Computer Lab,2026-09-01
+R0699,Lost,Diary,Stationery,Classroom A1,2026-09-30
+R0700,Lost,Bluetooth Speaker,Electronics,Library,2026-10-18
+R0701,Found,Umbrella,Accessories,Design Lab,2026-11-17
+R0702,Lost,USB Drive,Electronics,Classroom B2,2026-11-07
+R0703,Lost,Drawing Book,Stationery,Library,2026-08-10
+R0704,Found,Handbag,,Basketball Court,2026-09-28
+R0705,Lost,Wrist Watch,Accessories,Hostel Common Room,2026-09-23
+R0706,Found,Backpack,Bags,Hostel Entrance,2026-10-20
+R0707,Lost,Bluetooth Speaker,Electronics,Canteen,2026-10-13
+R0708,Lost,USB Drive,Electronics,Library,2026-08-25
+R0709,Found,USB Drive,,Hostel Common Room,2026-10-31
+R0710,Found,Bluetooth Speaker,Electronics,Library,2026-10-29
+R0711,Lost,Sports Shoes,Clothing,,2026-09-19
+R0712,Lost,,Books,Computer Lab 2,2026-10-03
+R0713,Found,Keys,Keys,Canteen,2026-09-21
+R0714,Found,Scarf,Clothing,Room 105,2026-09-01
+R0715,Lost,,,Computer Lab 2,2026-08-19
+R0716,Found,Wrist Watch,Accessories,Design Lab,2026-10-23
+R0717,Lost,,Clothing,Computer Lab 2,2026-10-28
+R0718,Lost,,Accessories,,2026-08-01
+R0719,Found,Lunch Box,Container,Main Parking,2026-11-05
+R0720,Lost,Pencil Pouch,,Computer Lab,2026-11-07
+R0721,Lost,Bluetooth Speaker,Electronics,Classroom A1,2026-08-14
+R0722,Lost,Water Bottle,Bottle,Classroom B2,2026-11-08
+R0723,Lost,Wallet,Wallet,Basketball Court,2026-09-24
+R0724,Found,Notebook,Stationery,Auditorium,2026-08-29
+R0725,Lost,Backpack,Bags,Hostel Common Room,2026-08-23
+R0726,Found,,Stationery,Central Library,
+R0727,Found,Backpack,Bags,,2026-10-29
+R0728,Lost,Library Book,Books,Library,2026-10-06
+R0729,Lost,Diary,Stationery,Seminar Hall,2026-09-29
+R0730,Found,Glasses,Accessories,Block A,2026-08-07
+R0731,Lost,Raincoat,Clothing,Computer Lab,2026-10-11
+R0732,Found,Backpack,Bags,Basketball Court,2026-09-01
+R0733,Lost,Headphones,,Classroom C1,2026-11-17
+R0734,Found,USB Drive,Electronics,Classroom A1,2026-08-16
+R0735,Found,Wrist Watch,Accessories,Design Lab,2026-09-28
+R0736,Found,Student ID Card,Documents,Room 105,2026-08-18
+R0737,Found,Tiffin Box,Container,Computer Lab 2,2026-11-11
+R0738,Lost,Scarf,Clothing,Room 204,2026-09-29
+R0739,Lost,Library Book,Books,Hostel Entrance,2026-10-25
+R0740,Found,USB Drive,Electronics,Sports Ground,2026-10-07
+R0741,Lost,Calculator,Electronics,Computer Lab,2026-10-11
+R0742,Lost,Notebook,Stationery,Central Library,2026-10-16
+R0743,Found,Drawing Book,Stationery,Central Library,
+R0744,Found,,Stationery,,2026-11-05
+R0745,Found,Headphones,Electronics,,2026-09-26
+R0746,Lost,Drawing Book,Stationery,Canteen,2026-10-18
+R0747,Lost,,Stationery,Cafeteria,2026-11-13
+R0748,Lost,Drawing Book,Stationery,College Bus Stop,
+R0749,Lost,Lunch Box,Container,Block A,2026-10-04
+R0750,Lost,Lunch Box,Container,Computer Lab 2,2026-09-24
+R0751,Lost,Glasses,Accessories,Hostel Common Room,2026-11-15
+R0752,Found,Pencil Pouch,Stationery,Seminar Hall,2026-10-10
+R0753,Lost,,Stationery,College Bus Stop,2026-09-27
+R0754,Found,Headphones,Electronics,Seminar Hall,2026-08-21
+R0755,Lost,Headphones,Electronics,Room 105,2026-11-04
+R0756,Lost,USB Drive,Electronics,Room 105,2026-09-30
+R0757,Found,Tiffin Box,Container,Hostel Common Room,
+R0758,Lost,Umbrella,Accessories,Basketball Court,2026-09-03
+R0759,Lost,Power Bank,Electronics,Classroom B2,2026-11-05
+R0760,Lost,Power Bank,Electronics,Canteen,2026-09-01
+R0761,Lost,Geometry Box,Stationery,Design Lab,2026-11-16
+R0762,Lost,Library Book,,Central Library,2026-10-21
+R0763,Found,Lunch Box,Container,Cafeteria,2026-09-05
+R0764,Lost,Scarf,Clothing,Block A,2026-11-07
+R0765,Found,Wallet,Wallet,Hostel Common Room,2026-11-08
+R0766,Lost,Student ID Card,Documents,Auditorium,2026-10-06
+R0767,Lost,Calculator,Electronics,Sports Ground,2026-10-02
+R0768,Found,Calculator,Electronics,College Bus Stop,2026-10-20
+R0769,Found,Library Book,Books,Computer Lab,2026-08-31
+R0770,Lost,Library Book,Books,Hostel Common Room,2026-09-05
+R0771,Found,Calculator,Electronics,Sports Ground,
+R0772,Found,Glasses,Accessories,Sports Ground,2026-08-10
+R0773,Lost,Backpack,Bags,Room 105,2026-10-31
+R0774,Found,Sports Shoes,Clothing,Design Lab,2026-09-06
+R0775,Found,Notebook,Stationery,Computer Lab,2026-08-31
+R0776,Lost,Wallet,Wallet,Design Lab,2026-09-04
+R0777,Found,Water Bottle,,Cafeteria,
+R0778,Lost,Headphones,Electronics,Classroom A1,2026-09-10
+R0779,Lost,Scarf,Clothing,Library,2026-10-09
+R0780,Lost,Sunglasses,Accessories,Central Library,2026-08-11
+R0781,Found,,,Block A,2026-08-18
+R0782,Found,Glasses,Accessories,Cafeteria,2026-08-20
+R0783,Found,Keys,Keys,,2026-08-30
+R0784,Lost,Handbag,Bags,Computer Lab 2,2026-09-19
+R0785,Lost,Diary,Stationery,Central Library,2026-10-28
+R0786,Lost,Library Book,Books,Library,2026-08-20
+R0787,Found,Keys,Keys,Central Library,2026-10-30
+R0788,Lost,Geometry Box,Stationery,Hostel Common Room,2026-08-28
+R0789,Lost,,Books,Canteen,2026-08-09
+R0790,Lost,Handbag,Bags,Sports Ground,2026-09-23
+R0791,Found,Scarf,Clothing,Basketball Court,2026-09-22
+R0792,Lost,Raincoat,Clothing,,2026-09-12
+R0793,Found,Student ID Card,Documents,Computer Lab,2026-10-09
+R0794,Lost,Calculator,Electronics,Computer Lab 2,2026-09-29
+R0795,,,Container,,2026-09-23
+R0796,Found,Geometry Box,Stationery,Computer Lab,2026-08-08
+R0797,Found,Tiffin Box,Container,Design Lab,2026-08-27
+R0798,Lost,Glasses,Accessories,Seminar Hall,2026-11-15
+R0799,Found,Handbag,Bags,Block A,2026-09-23
+R0800,Lost,,Documents,Classroom A1,2026-09-19
+R0801,Found,Sunglasses,Accessories,Classroom B2,2026-11-07
+R0802,Lost,Calculator,Electronics,Basketball Court,2026-10-14
+R0803,Lost,Wrist Watch,Accessories,Sports Ground,2026-10-29
+R0804,Found,Library Book,Books,Auditorium,2026-08-03
+R0805,Lost,Drawing Book,Stationery,Hostel Entrance,2026-11-06
+R0806,Found,Keys,Keys,Central Library,2026-10-13
+R0807,Lost,Wallet,Wallet,Room 105,2026-09-18
+R0808,Found,USB Drive,Electronics,Computer Lab 2,2026-10-01
+R0809,Lost,Drawing Book,Stationery,,2026-08-01
+R0810,Lost,Umbrella,Accessories,,2026-09-15
+R0811,Found,Lunch Box,Container,Basketball Court,2026-09-08
+R0812,Found,Notebook,Stationery,Canteen,2026-11-05
+R0813,Lost,Sports Shoes,Clothing,Cafeteria,
+R0814,Found,,Electronics,Hostel Entrance,2026-11-15
+R0815,Lost,Wallet,Wallet,Room 204,2026-09-23
+R0816,Lost,Handbag,Bags,Computer Lab 2,2026-10-08
+R0817,Found,Headphones,Electronics,Room 105,2026-11-04
+R0818,Lost,,,Design Lab,2026-11-03
+R0819,Lost,Bluetooth Speaker,,Design Lab,2026-10-09
+R0820,Found,Bluetooth Speaker,Electronics,,2026-11-11
+R0821,Found,Raincoat,Clothing,Design Lab,2026-10-17
+R0822,,Earbuds Case,Electronics,Central Library,2026-08-29
+R0823,Found,Glasses,Accessories,Room 204,2026-10-02
+R0824,Lost,Earbuds Case,Electronics,Room 105,2026-08-29
+R0825,Lost,Sports Shoes,Clothing,Basketball Court,2026-09-04
+R0826,Found,Tiffin Box,Container,Room 204,2026-09-25
+R0827,Lost,,Container,Room 105,2026-10-02
+R0828,Found,Pencil Pouch,Stationery,Hostel Entrance,2026-08-04
+R0829,Lost,Power Bank,Electronics,Main Parking,2026-09-19
+R0830,Found,Diary,,Sports Ground,2026-09-13
+R0831,Found,Scarf,Clothing,Computer Lab,2026-10-25
+R0832,Found,Bluetooth Speaker,Electronics,Computer Lab 2,2026-10-26
+R0833,Lost,Notebook,Stationery,Cafeteria,2026-11-11
+R0834,Lost,Handbag,Bags,Design Lab,2026-09-21
+R0835,Lost,Raincoat,Clothing,Library,2026-11-01
+R0836,Found,Calculator,Electronics,,2026-08-22
+R0837,Found,Glasses,Accessories,Room 204,2026-11-16
+R0838,Lost,Geometry Box,,Classroom A1,2026-09-29
+R0839,Lost,Bluetooth Speaker,Electronics,Block A,
+R0840,Found,Handbag,Bags,Basketball Court,2026-10-19
+R0841,,Geometry Box,Stationery,College Bus Stop,2026-10-08
+R0842,Found,Notebook,Stationery,,2026-08-04
+R0843,Found,Pencil Pouch,Stationery,Block A,2026-09-20
+R0844,Lost,Earbuds Case,Electronics,Room 105,2026-10-15
+R0845,Lost,Lunch Box,Container,Main Parking,2026-10-12
+R0846,Lost,USB Drive,Electronics,Hostel Entrance,2026-10-24
+R0847,Lost,Tiffin Box,Container,Canteen,2026-08-04
+R0848,Lost,Drawing Book,Stationery,Classroom A1,2026-08-11
+R0849,Found,USB Drive,Electronics,Computer Lab,2026-10-22
+R0850,Lost,Drawing Book,Stationery,,2026-09-24
+R0851,Lost,Drawing Book,Stationery,Library,2026-08-18
+R0852,Lost,Handbag,Bags,Room 204,2026-09-29
+R0853,Found,Glasses,Accessories,Library,2026-08-24
+R0854,Lost,Pencil Pouch,Stationery,Classroom A1,2026-08-07
+R0855,Lost,Glasses,Accessories,,2026-09-03
+R0856,Lost,Scarf,Clothing,,2026-09-18
+R0857,Found,Diary,Stationery,College Bus Stop,2026-09-11
+R0858,Found,Pencil Pouch,,Central Library,2026-08-28
+R0859,Found,Umbrella,,Central Library,2026-09-28
+R0860,Found,Power Bank,Electronics,Design Lab,2026-09-11
+R0861,Lost,Tiffin Box,Container,Basketball Court,2026-09-13
+R0862,Found,Diary,Stationery,Cafeteria,2026-11-06
+R0863,Found,Wrist Watch,Accessories,Classroom B2,2026-09-18
+R0864,Found,Sunglasses,Accessories,Auditorium,2026-09-05
+R0865,Found,Handbag,Bags,Basketball Court,2026-11-05
+R0866,Found,Bluetooth Speaker,Electronics,Computer Lab 2,2026-11-15
+R0867,Lost,,Stationery,Auditorium,2026-09-23
+R0868,Lost,Backpack,Bags,Room 105,2026-09-02
+R0869,Lost,Scarf,Clothing,Hostel Common Room,2026-11-15
+R0870,Found,Notebook,Stationery,,2026-08-11
+R0871,Lost,Earbuds Case,Electronics,College Bus Stop,2026-09-30
+R0872,Lost,Pencil Pouch,Stationery,Basketball Court,2026-08-03
+R0873,Found,Umbrella,Accessories,Room 204,2026-11-04
+R0874,Lost,Geometry Box,Stationery,,2026-10-09
+R0875,,Student ID Card,Documents,,2026-08-07
+R0876,Lost,Notebook,Stationery,Room 204,2026-09-14
+R0877,Found,Lunch Box,Container,Canteen,2026-08-29
+R0878,Lost,Handbag,Bags,Room 105,2026-10-23
+R0879,,Water Bottle,Bottle,Cafeteria,2026-08-09
+R0880,Found,Diary,Stationery,Block A,2026-11-08
+R0881,Lost,Raincoat,Clothing,Computer Lab 2,2026-10-23
+R0882,Found,Phone Charger,Electronics,Computer Lab,2026-08-06
+R0883,,Water Bottle,Bottle,Block A,2026-11-05
+R0884,Lost,Lunch Box,Container,Canteen,2026-08-04
+R0885,Found,Sports Shoes,Clothing,Design Lab,2026-09-01
+R0886,Found,Wrist Watch,Accessories,,2026-08-26
+R0887,Lost,,Electronics,Hostel Entrance,2026-11-16
+R0888,Lost,Wallet,Wallet,College Bus Stop,2026-08-03
+R0889,Lost,Diary,Stationery,Computer Lab,
+R0890,Found,Tiffin Box,Container,Basketball Court,2026-08-20
+R0891,Found,Keys,Keys,Block A,2026-08-31
+R0892,Found,Backpack,Bags,Design Lab,2026-08-17
+R0893,Found,Bluetooth Speaker,Electronics,Hostel Entrance,2026-09-30
+R0894,Found,Phone Charger,Electronics,Room 105,2026-10-25
+R0895,Found,USB Drive,Electronics,Central Library,2026-08-15
+R0896,Found,Glasses,Accessories,Design Lab,2026-10-12
+R0897,Found,Calculator,Electronics,Classroom C1,2026-08-28
+R0898,Lost,Water Bottle,Bottle,Design Lab,2026-09-29
+R0899,,Wrist Watch,Accessories,Computer Lab 2,2026-10-29
+R0900,Lost,Sports Shoes,,Room 204,2026-09-02
+R0901,Lost,Geometry Box,Stationery,Main Parking,
+R0902,,,Accessories,Block A,2026-09-17
+R0903,Found,Wallet,,Cafeteria,2026-08-22
+R0904,Lost,,Electronics,Auditorium,2026-10-17
+R0905,Found,Drawing Book,Stationery,Library,2026-10-17
+R0906,Lost,Pencil Pouch,,Cafeteria,2026-11-04
+R0907,Found,Lunch Box,Container,Room 204,2026-10-31
+R0908,Found,Power Bank,Electronics,Basketball Court,2026-08-15
+R0909,Lost,Power Bank,Electronics,Hostel Entrance,2026-11-08
+R0910,Lost,,Clothing,Library,2026-11-13
+R0911,Found,Umbrella,Accessories,,2026-08-21
+R0912,Lost,Water Bottle,,Central Library,2026-09-09
+R0913,Lost,Scarf,Clothing,,2026-08-14
+R0914,Lost,Tiffin Box,Container,Cafeteria,2026-10-14
+R0915,Found,Calculator,Electronics,Classroom C1,2026-08-04
+R0916,Found,Tiffin Box,Container,Classroom C1,2026-09-09
+R0917,Found,Library Book,Books,Room 204,2026-10-13
+R0918,Found,Earbuds Case,Electronics,Canteen,2026-10-26
+R0919,Found,Earbuds Case,Electronics,Cafeteria,2026-09-18
+R0920,Lost,Backpack,Bags,Basketball Court,2026-09-20
+R0921,Found,Power Bank,Electronics,Basketball Court,2026-10-31
+R0922,Lost,,Bottle,Auditorium,2026-08-26
+R0923,Lost,Power Bank,Electronics,Hostel Entrance,2026-08-10
+R0924,Lost,Library Book,Books,Hostel Common Room,2026-10-15
+R0925,Found,Tiffin Box,Container,Cafeteria,2026-10-28
+R0926,,Glasses,Accessories,,2026-11-15
+R0927,Found,Phone Charger,Electronics,Canteen,2026-10-20
+R0928,Lost,Notebook,Stationery,Hostel Common Room,2026-09-01
+R0929,Found,Diary,Stationery,Cafeteria,2026-08-14
+R0930,Found,,Bags,Classroom A1,2026-10-29
+R0931,Lost,Power Bank,Electronics,Main Parking,2026-11-07
+R0932,Found,Bluetooth Speaker,Electronics,Library,2026-09-08
+R0933,Found,Wallet,Wallet,Cafeteria,2026-11-17
+R0934,Lost,Glasses,Accessories,College Bus Stop,2026-10-27
+R0935,Lost,Bluetooth Speaker,Electronics,Main Parking,2026-10-16
+R0936,Lost,Backpack,Bags,Library,2026-11-12
+R0937,,Sports Shoes,Clothing,Basketball Court,2026-08-16
+R0938,Lost,Geometry Box,Stationery,Cafeteria,2026-11-10
+R0939,Lost,Sports Shoes,Clothing,Sports Ground,2026-10-12
+R0940,Found,Library Book,,Cafeteria,2026-11-09
+R0941,Lost,,Stationery,Central Library,2026-08-06
+R0942,Found,Student ID Card,Documents,Computer Lab 2,2026-09-14
+R0943,Lost,Power Bank,Electronics,Computer Lab,2026-10-08
+R0944,Lost,Tiffin Box,Container,,2026-09-24
+R0945,Found,Calculator,Electronics,Sports Ground,2026-10-24
+R0946,,Student ID Card,Documents,,2026-09-17
+R0947,Lost,Earbuds Case,Electronics,Design Lab,2026-08-09
+R0948,Found,Backpack,Bags,Seminar Hall,2026-10-04
+R0949,Lost,Drawing Book,Stationery,Design Lab,2026-10-22
+R0950,Found,Keys,Keys,Block A,2026-09-13
+R0951,Lost,Sports Shoes,Clothing,,2026-08-02
+R0952,Found,Wallet,Wallet,Room 105,2026-11-17
+R0953,Found,Tiffin Box,Container,Central Library,2026-09-23
+R0954,Lost,Earbuds Case,Electronics,Main Parking,2026-11-14
+R0955,Found,Wrist Watch,Accessories,Sports Ground,2026-10-02
+R0956,Lost,Tiffin Box,Container,Room 204,2026-08-14
+R0957,Found,Notebook,Stationery,Classroom B2,2026-09-25
+R0958,Lost,Lunch Box,Container,Classroom A1,2026-09-16
+R0959,Found,Student ID Card,Documents,,2026-10-21
+R0960,Lost,Student ID Card,Documents,,2026-11-15
+R0961,Found,Wrist Watch,Accessories,Computer Lab 2,2026-09-28
+R0962,Lost,Earbuds Case,Electronics,College Bus Stop,2026-10-30
+R0963,Found,Handbag,Bags,,2026-08-20
+R0964,Found,Headphones,Electronics,Classroom B2,2026-09-25
+R0965,Lost,Power Bank,Electronics,,2026-08-23
+R0966,Lost,Bluetooth Speaker,Electronics,Sports Ground,2026-11-02
+R0967,Lost,Geometry Box,Stationery,Basketball Court,2026-10-06
+R0968,Found,Diary,Stationery,,2026-10-23
+R0969,Lost,Calculator,Electronics,Main Parking,2026-09-04
+R0970,Lost,,Electronics,Basketball Court,2026-10-18
+R0971,Found,,Electronics,Block A,2026-11-12
+R0972,Found,Calculator,Electronics,Room 204,2026-10-08
+R0973,Lost,Diary,Stationery,Canteen,2026-11-08
+R0974,Found,Drawing Book,Stationery,Central Library,2026-10-01
+R0975,Found,Phone Charger,Electronics,Computer Lab 2,2026-09-29
+R0976,Lost,Tiffin Box,,Computer Lab,2026-09-25
+R0977,Lost,Bluetooth Speaker,Electronics,Classroom B2,2026-11-14
+R0978,Found,Lunch Box,,Central Library,2026-11-02
+R0979,Lost,Drawing Book,Stationery,,
+R0980,Found,USB Drive,Electronics,Design Lab,
+R0981,Lost,Calculator,Electronics,Basketball Court,2026-09-11
+R0982,Lost,Calculator,Electronics,Computer Lab 2,2026-09-01
+R0983,Lost,Handbag,Bags,Hostel Entrance,2026-11-15
+R0984,Lost,Glasses,Accessories,Main Parking,2026-08-12
+R0985,Lost,USB Drive,Electronics,Canteen,2026-09-05
+R0986,Found,Drawing Book,Stationery,Sports Ground,2026-09-27
+R0987,Found,Bluetooth Speaker,,Basketball Court,2026-09-01
+R0988,Found,Earbuds Case,Electronics,Classroom B2,2026-11-05
+R0989,Lost,Wallet,Wallet,Seminar Hall,2026-09-29
+R0990,Found,Earbuds Case,Electronics,Computer Lab 2,2026-10-12
+R0991,Lost,Glasses,Accessories,Computer Lab 2,2026-10-18
+R0992,Found,Student ID Card,Documents,Classroom C1,2026-10-25
+R0993,Found,Glasses,Accessories,Seminar Hall,2026-09-18
+R0994,Found,Raincoat,Clothing,,2026-09-13
+R0995,Found,Student ID Card,Documents,Room 204,2026-08-04
+R0996,Found,Drawing Book,Stationery,Block A,2026-10-03
+R0997,Lost,Tiffin Box,Container,College Bus Stop,2026-11-17
+R0998,Found,,Accessories,Central Library,2026-09-11
+R0999,Lost,,Books,Basketball Court,2026-08-24
+R1000,Lost,Notebook,Stationery,Classroom C1,2026-10-02
